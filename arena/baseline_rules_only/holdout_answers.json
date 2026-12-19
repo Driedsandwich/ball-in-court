@@ -89,7 +89,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Alder Whitcombe,\n\nOn 2026-11-10, the open item was “Please send the agreement so Wren can book her shoot day.”.\nCould you send the legal update or share when we should expect it?",
+      "text": "Hi Alder Whitcombe,\n\nOn 2026-11-10, the open item was “Please send the agreement so Wren can book her shoot day.”\nCould you send the legal update or share when we should expect it?",
       "kind": "follow_up"
     }
   },
@@ -149,7 +149,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Dario Okonkwo,\n\nOn 2026-12-01 (due 2026-12-08), the open item was “One thing on my side for the contract: I'll send my company's registered details by December 8, my accountant is still checking them.”.\nCould you confirm your decision so we can move this forward?",
+      "text": "Hi Dario Okonkwo,\n\nOn 2026-12-01 (due 2026-12-08), the open item was “One thing on my side for the contract: I'll send my company's registered details by December 8, my accountant is still checking them.”\nCould you confirm your decision so we can move this forward?",
       "kind": "follow_up"
     }
   },
@@ -243,7 +243,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Ines Calloway,\n\nOn 2026-11-24, the open item was “Can you confirm when it will be paid?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Ines Calloway,\n\nOn 2026-11-24, the open item was “Can you confirm when it will be paid?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -337,7 +337,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Ruth Ellesmere,\n\nOn 2026-11-20, the open item was “Could you confirm the transfer date?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Ruth Ellesmere,\n\nOn 2026-11-20, the open item was “Could you confirm the transfer date?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -431,7 +431,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Kit Albrecht,\n\nOn 2026-11-12 (due 2026-11-20), the open item was “We'll send the creative brief and the discount code by Nov 20.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "text": "Hi Kit Albrecht,\n\nOn 2026-11-12 (due 2026-11-20), the open item was “We'll send the creative brief and the discount code by Nov 20.”\nCould you share the outstanding brief materials or confirm their delivery date?",
       "kind": "follow_up"
     }
   },
@@ -525,7 +525,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Perrin Mothersole,\n\nOn 2026-12-02, the open item was “Hi Perrin, any word on the key messages and the product list?”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "text": "Hi Perrin Mothersole,\n\nOn 2026-12-02, the open item was “Hi Perrin, any word on the key messages and the product list?”\nCould you share the outstanding brief materials or confirm their delivery date?",
       "kind": "follow_up"
     }
   },
@@ -585,7 +585,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Bastian Rooke,\n\nOn 2026-11-04, the open item was “Can you confirm budget and which of the three concepts you want first?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Bastian Rooke,\n\nOn 2026-11-04, the open item was “Can you confirm budget and which of the three concepts you want first?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -679,7 +679,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Dev Aranguren,\n\nOn 2026-11-09, the open item was “Which would you prefer?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Dev Aranguren,\n\nOn 2026-11-09, the open item was “Which would you prefer?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -773,7 +773,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-16 (due 2026-12-01), the open item was “I'll send the first cut by Dec 1.”.\nOn 2026-12-11, the open item was “we can review it while you finish.”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-16 (due 2026-12-01), the open item was “I'll send the first cut by Dec 1.”\nOn 2026-12-11, the open item was “we can review it while you finish.”",
       "kind": "internal"
     }
   },
@@ -800,7 +800,7 @@
         "actor": "creator",
         "recipient": "brand",
         "topic": "content",
-        "due_date": "2026-11-30",
+        "due_date": "2026-12-07",
         "fulfillment": null,
         "owner": "creator",
         "status": "open"
@@ -819,7 +819,7 @@
         "actor": "creator",
         "recipient": "brand",
         "topic": "content",
-        "due_date": "2026-11-30",
+        "due_date": "2026-12-07",
         "fulfillment": null,
         "owner": "creator",
         "status": "open"
@@ -833,7 +833,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Noor Haddad-Kline,\n\nOn 2026-11-24 (due 2026-11-30), the open item was “I'll send reel two and the carousel draft by Monday, December 7.”.\nCould you share the content or confirm when it will be ready?",
+      "text": "Hi Noor Haddad-Kline,\n\nOn 2026-11-24 (due 2026-12-07), the open item was “I'll send reel two and the carousel draft by Monday, December 7.”\nCould you share the content or confirm when it will be ready?",
       "kind": "follow_up"
     }
   },
@@ -927,7 +927,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-12 (due 2026-11-20), the open item was “I'll send the storyboard by Nov 20 so you can approve it before capture.”.\nOn 2026-11-12 (due 2026-11-18), the open item was “We'll send the beta access codes by Nov 18.”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-12 (due 2026-11-20), the open item was “I'll send the storyboard by Nov 20 so you can approve it before capture.”\nOn 2026-11-12 (due 2026-11-18), the open item was “We'll send the beta access codes by Nov 18.”",
       "kind": "internal"
     }
   },
@@ -1055,7 +1055,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Jonas Vetterli,\n\nOn 2026-11-18, the open item was “Could you confirm your shipping address and tote size?”.\nCould you confirm your decision so we can move this forward?",
+      "text": "Hi Jonas Vetterli,\n\nOn 2026-11-18, the open item was “Could you confirm your shipping address and tote size?”\nCould you confirm your decision so we can move this forward?",
       "kind": "follow_up"
     }
   },
@@ -1183,7 +1183,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "On 2026-11-20 (due 2026-11-25), the open item was “I'll check his calendar and confirm his availability by Wednesday.”.\nPlease complete the open item or record its next date.",
+      "text": "On 2026-11-20 (due 2026-11-25), the open item was “I'll check his calendar and confirm his availability by Wednesday.”\nPlease complete the open item or record its next date.",
       "kind": "internal"
     }
   },
@@ -1277,7 +1277,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Corwin Haldane,\n\nOn 2026-11-11, the open item was “Can you confirm which of these works?”.\nCould you confirm what you can agree to on that point?",
+      "text": "Hi Corwin Haldane,\n\nOn 2026-11-11, the open item was “Can you confirm which of these works?”\nCould you confirm what you can agree to on that point?",
       "kind": "follow_up"
     }
   },
@@ -1439,7 +1439,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-09, the open item was “Can you confirm which you prefer?”.\nOn 2026-11-12, the open item was “Can you also tell me when your two other sponsorships end?”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-09, the open item was “Can you confirm which you prefer?”\nOn 2026-11-12, the open item was “Can you also tell me when your two other sponsorships end?”",
       "kind": "internal"
     }
   },
@@ -1490,7 +1490,7 @@
         "actor": "creator",
         "recipient": "brand",
         "topic": "reply",
-        "due_date": "2026-12-04",
+        "due_date": "2026-12-11",
         "fulfillment": null,
         "owner": "creator",
         "status": "open"
@@ -1509,7 +1509,7 @@
         "actor": "creator",
         "recipient": "brand",
         "topic": "reply",
-        "due_date": "2026-12-04",
+        "due_date": "2026-12-11",
         "fulfillment": null,
         "owner": "creator",
         "status": "open"
@@ -1523,7 +1523,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Rosalind Tennant,\n\nOn 2026-12-02 (due 2026-12-04), the open item was “I'll post the reel by Friday, December 11.”.\nCould you confirm your decision so we can move this forward?",
+      "text": "Hi Rosalind Tennant,\n\nOn 2026-12-02 (due 2026-12-11), the open item was “I'll post the reel by Friday, December 11.”\nCould you confirm your decision so we can move this forward?",
       "kind": "follow_up"
     }
   },
@@ -1677,7 +1677,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Jasper Quillfeather,\n\nOn 2026-11-25, the open item was “Could you send a contract and tell me how you found me?”.\nCould you send the legal update or share when we should expect it?",
+      "text": "Hi Jasper Quillfeather,\n\nOn 2026-11-25, the open item was “Could you send a contract and tell me how you found me?”\nCould you send the legal update or share when we should expect it?",
       "kind": "follow_up"
     }
   },
@@ -1737,7 +1737,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Leif Sundqvist,\n\nOn 2026-11-02, the open item was “Are you still planning to run it this season?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Leif Sundqvist,\n\nOn 2026-11-02, the open item was “Are you still planning to run it this season?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   }

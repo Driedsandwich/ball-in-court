@@ -127,14 +127,16 @@ NUMBERED_VIDEO = re.compile(rf"\bvideos?\s+((?:{NUMBER})(?:\s*(?:,|and|&)\s*(?:{
 NUMBER_WORDS = {word: str(index) for index, word in enumerate(
     "one two three four five six seven eight nine ten".split(), 1)}
 WEEKDAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+MONTH_DAY = (r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|"
+             r"jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:tember)?|oct(?:ober)?|nov(?:ember)?|"
+             r"dec(?:ember)?)\.?\s+\d{1,2}(?:,?\s+\d{4})?")
 DATE_PATTERN = re.compile(
     r"\b(?:by|before|no later than|on|due|in)\s+"
     r"(?:(?:the\s+)?(?:end of (?:day|week)|eod|eow)|today|tomorrow|"
-    r"(?:this |next )?(?:" + "|".join(WEEKDAYS) + r")|\d{4}-\d{2}-\d{2}|"
-    r"\d+\s+days?|(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|"
-    r"jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:tember)?|oct(?:ober)?|nov(?:ember)?|"
-    r"dec(?:ember)?)\.?\s+\d{1,2}(?:,?\s+\d{4})?)\b", re.I,
+    r"(?:this |next )?(?:" + "|".join(WEEKDAYS) + r")(?:,?\s+" + MONTH_DAY + r")?|\d{4}-\d{2}-\d{2}|"
+    r"\d+\s+days?|" + MONTH_DAY + r")\b", re.I,
 )
+WEEKDAY_THEN_DATE = re.compile(r"(?:this |next )?(?:" + "|".join(WEEKDAYS) + r"),?\s+(" + MONTH_DAY + r")$", re.I)
 
 
 def topic_for(quote: str) -> str:
@@ -164,6 +166,8 @@ def due_date(quote: str, sent_at: datetime, *, event_date: bool = False) -> date
     else:
         return None
     phrase = phrase.removeprefix("the ").replace(".", "")
+    if explicit := WEEKDAY_THEN_DATE.match(phrase):
+        phrase = explicit[1]  # "Monday, December 7": the written date wins over the weekday
     base = sent_at.date()
     if phrase in ("today", "eod", "end of day"):
         return base

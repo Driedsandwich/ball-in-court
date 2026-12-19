@@ -89,7 +89,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Rennick Aldous,\n\nOn 2026-11-12, the open item was “Are the 16th dates still good for you?”.\nCould you send the legal update or share when we should expect it?",
+      "text": "Hi Rennick Aldous,\n\nOn 2026-11-12, the open item was “Are the 16th dates still good for you?”\nCould you send the legal update or share when we should expect it?",
       "kind": "follow_up"
     }
   },
@@ -133,7 +133,7 @@
         "actor": "brand",
         "recipient": "manager",
         "topic": "legal",
-        "due_date": "2026-11-20",
+        "due_date": "2026-11-27",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -169,7 +169,7 @@
         "actor": "brand",
         "recipient": "manager",
         "topic": "legal",
-        "due_date": "2026-11-20",
+        "due_date": "2026-11-27",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -183,7 +183,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Caspian Doyle,\n\nOn 2026-11-09, the open item was “Could you send back a clean version with those changes?”.\nCould you send the legal update or share when we should expect it?",
+      "text": "Hi Caspian Doyle,\n\nOn 2026-11-09, the open item was “Could you send back a clean version with those changes?”\nCould you send the legal update or share when we should expect it?",
       "kind": "follow_up"
     }
   },
@@ -277,7 +277,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Greer Waldron,\n\nOn 2026-12-07, the open item was “Can you confirm when it will be paid?”.\nCould you confirm the payment or purchase order status and the next date?",
+      "text": "Hi Greer Waldron,\n\nOn 2026-12-07, the open item was “Can you confirm when it will be paid?”\nCould you confirm the payment or purchase order status and the next date?",
       "kind": "follow_up"
     }
   },
@@ -304,7 +304,7 @@
         "actor": "brand",
         "recipient": "manager",
         "topic": "payment",
-        "due_date": "2026-11-06",
+        "due_date": "2026-11-13",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -323,7 +323,7 @@
         "actor": "brand",
         "recipient": "manager",
         "topic": "payment",
-        "due_date": "2026-11-06",
+        "due_date": "2026-11-13",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -337,7 +337,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Yvette Strand,\n\nOn 2026-11-05 (due 2026-11-06), the open item was “I'll raise the PO by Friday Nov 13.”.\nCould you confirm the payment or purchase order status and the next date?",
+      "text": "Hi Yvette Strand,\n\nOn 2026-11-05 (due 2026-11-13), the open item was “I'll raise the PO by Friday Nov 13.”\nCould you confirm the payment or purchase order status and the next date?",
       "kind": "follow_up"
     }
   },
@@ -364,7 +364,7 @@
         "actor": "brand",
         "recipient": "manager",
         "topic": "reply",
-        "due_date": "2026-11-12",
+        "due_date": "2026-11-19",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -417,7 +417,7 @@
         "actor": "brand",
         "recipient": "manager",
         "topic": "reply",
-        "due_date": "2026-11-12",
+        "due_date": "2026-11-19",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -465,7 +465,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Ophelia Grange,\n\nOn 2026-11-10 (due 2026-11-12), the open item was “I'll send all three by Thursday Nov 19.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "text": "Hi Ophelia Grange,\n\nOn 2026-11-10 (due 2026-11-19), the open item was “I'll send all three by Thursday Nov 19.”\nCould you share the outstanding brief materials or confirm their delivery date?",
       "kind": "follow_up"
     }
   },
@@ -593,7 +593,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Ingrid Solheim,\n\nOn 2026-11-11, the open item was “Could you confirm whether you'd like paid whitelisting included?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Ingrid Solheim,\n\nOn 2026-11-11, the open item was “Could you confirm whether you'd like paid whitelisting included?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -653,7 +653,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Marguerite Oyelaran,\n\nOn 2026-12-08, the open item was “Does the $1,900 work, or would you like to counter?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Marguerite Oyelaran,\n\nOn 2026-12-08, the open item was “Does the $1,900 work, or would you like to counter?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -680,7 +680,7 @@
         "actor": "creator",
         "recipient": "brand",
         "topic": "content",
-        "due_date": "2026-11-13",
+        "due_date": "2026-11-20",
         "fulfillment": null,
         "owner": "creator",
         "status": "open"
@@ -716,7 +716,7 @@
         "actor": "creator",
         "recipient": "brand",
         "topic": "content",
-        "due_date": "2026-11-13",
+        "due_date": "2026-11-20",
         "fulfillment": null,
         "owner": "creator",
         "status": "open"
@@ -747,7 +747,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Eilidh Varga,\n\nOn 2026-11-10 (due 2026-11-13), the open item was “I'll send the first cut by Friday Nov 20.”.\nCould you share the content or confirm when it will be ready?",
+      "text": "Hi Eilidh Varga,\n\nOn 2026-11-10 (due 2026-11-20), the open item was “I'll send the first cut by Friday Nov 20.”\nCould you share the content or confirm when it will be ready?",
       "kind": "follow_up"
     }
   },
@@ -841,7 +841,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-13 (due 2026-11-18), the open item was “I'll upload the revised cut by Wednesday Nov 18.”.\nOn 2026-12-12, the open item was “Where is the revised cut?”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-13 (due 2026-11-18), the open item was “I'll upload the revised cut by Wednesday Nov 18.”\nOn 2026-12-12, the open item was “Where is the revised cut?”",
       "kind": "internal"
     }
   },
@@ -901,7 +901,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Ravi Penhaligon,\n\nOn 2026-11-19 (due 2026-11-20), the open item was “I'll sign it this week.”.\nCould you confirm your decision so we can move this forward?",
+      "text": "Hi Ravi Penhaligon,\n\nOn 2026-11-19 (due 2026-11-20), the open item was “I'll sign it this week.”\nCould you confirm your decision so we can move this forward?",
       "kind": "follow_up"
     }
   },
@@ -961,7 +961,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "On 2026-12-15 (due 2026-12-21), the open item was “Lucinda, could you tell us your concept choice by Dec 21?”.\nPlease complete the open item or record its next date.",
+      "text": "On 2026-12-15 (due 2026-12-21), the open item was “Lucinda, could you tell us your concept choice by Dec 21?”\nPlease complete the open item or record its next date.",
       "kind": "internal"
     }
   },
@@ -988,7 +988,7 @@
         "actor": "manager",
         "recipient": "brand",
         "topic": "reply",
-        "due_date": "2026-11-13",
+        "due_date": "2026-11-20",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -1024,7 +1024,7 @@
         "actor": "manager",
         "recipient": "brand",
         "topic": "reply",
-        "due_date": "2026-11-13",
+        "due_date": "2026-11-20",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -1055,7 +1055,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Landon Achebe,\n\nOn 2026-11-11 (due 2026-11-13), the open item was “Could you confirm whether that works for you by Friday Nov 20?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Landon Achebe,\n\nOn 2026-11-11 (due 2026-11-20), the open item was “Could you confirm whether that works for you by Friday Nov 20?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -1099,7 +1099,7 @@
         "actor": "manager",
         "recipient": "brand",
         "topic": "terms",
-        "due_date": "2026-11-26",
+        "due_date": "2026-12-10",
         "fulfillment": null,
         "owner": "manager",
         "status": "open"
@@ -1135,7 +1135,7 @@
         "actor": "manager",
         "recipient": "brand",
         "topic": "terms",
-        "due_date": "2026-11-26",
+        "due_date": "2026-12-10",
         "fulfillment": null,
         "owner": "manager",
         "status": "open"
@@ -1149,7 +1149,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-18, the open item was “Could you narrow it to e-bikes only?”.\nOn 2026-11-24 (due 2026-11-26), the open item was “I'll come back with Cleo's position on the exclusivity by Thursday Dec 10.”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-18, the open item was “Could you narrow it to e-bikes only?”\nOn 2026-11-24 (due 2026-12-10), the open item was “I'll come back with Cleo's position on the exclusivity by Thursday Dec 10.”",
       "kind": "internal"
     }
   },
@@ -1363,7 +1363,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Gideon Strand,\n\nOn 2026-11-15, the open item was “Please send a contract and your company registration details.”.\nCould you send the legal update or share when we should expect it?",
+      "text": "Hi Gideon Strand,\n\nOn 2026-11-15, the open item was “Please send a contract and your company registration details.”\nCould you send the legal update or share when we should expect it?",
       "kind": "follow_up"
     }
   },
@@ -1423,7 +1423,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Joss Hallworth,\n\nOn 2026-11-02, the open item was “Would you be open to a smaller deal, a single reel at $1,500?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Joss Hallworth,\n\nOn 2026-11-02, the open item was “Would you be open to a smaller deal, a single reel at $1,500?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -1517,7 +1517,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-06 (due 2026-11-11), the open item was “I'll send the creative brief and product codes by Wednesday Nov 11.”.\nOn 2026-11-23, the open item was “Sunniva, could you confirm your delivery address and a backup contact name for the courier?”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-06 (due 2026-11-11), the open item was “I'll send the creative brief and product codes by Wednesday Nov 11.”\nOn 2026-11-23, the open item was “Sunniva, could you confirm your delivery address and a backup contact name for the courier?”",
       "kind": "internal"
     }
   },
@@ -1544,7 +1544,7 @@
         "actor": "creator",
         "recipient": "brand",
         "topic": "content",
-        "due_date": "2026-11-10",
+        "due_date": "2026-11-17",
         "fulfillment": null,
         "owner": "creator",
         "status": "open"
@@ -1561,7 +1561,7 @@
         "actor": "brand",
         "recipient": "creator",
         "topic": "terms",
-        "due_date": "2026-11-13",
+        "due_date": "2026-12-04",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -1578,7 +1578,7 @@
         "actor": "manager",
         "recipient": "brand",
         "topic": "legal",
-        "due_date": "2026-12-18",
+        "due_date": "2027-12-04",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -1597,7 +1597,7 @@
         "actor": "creator",
         "recipient": "brand",
         "topic": "content",
-        "due_date": "2026-11-10",
+        "due_date": "2026-11-17",
         "fulfillment": null,
         "owner": "creator",
         "status": "open"
@@ -1614,7 +1614,7 @@
         "actor": "brand",
         "recipient": "creator",
         "topic": "terms",
-        "due_date": "2026-11-13",
+        "due_date": "2026-12-04",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -1631,7 +1631,7 @@
         "actor": "manager",
         "recipient": "brand",
         "topic": "legal",
-        "due_date": "2026-12-18",
+        "due_date": "2027-12-04",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -1645,7 +1645,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-10 (due 2026-11-10), the open item was “I'll send the script draft for the recipe video by Tuesday Nov 17.”.\nOn 2026-11-11 (due 2026-11-13), the open item was “I'll send the amended agreement with the exclusivity wording by Friday Dec 4.”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-10 (due 2026-11-17), the open item was “I'll send the script draft for the recipe video by Tuesday Nov 17.”\nOn 2026-11-11 (due 2026-12-04), the open item was “I'll send the amended agreement with the exclusivity wording by Friday Dec 4.”",
       "kind": "internal"
     }
   },
@@ -1689,7 +1689,7 @@
         "actor": "brand",
         "recipient": "manager",
         "topic": "payment",
-        "due_date": "2026-11-27",
+        "due_date": "2026-12-04",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -1725,7 +1725,7 @@
         "actor": "brand",
         "recipient": "manager",
         "topic": "payment",
-        "due_date": "2026-11-27",
+        "due_date": "2026-12-04",
         "fulfillment": null,
         "owner": "brand",
         "status": "open"
@@ -1739,7 +1739,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-12, the open item was “Could you send your W-9 and your preferred invoicing name?”.\nOn 2026-11-24 (due 2026-11-27), the open item was “We'll issue the PO by Friday Dec 4.”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-12, the open item was “Could you send your W-9 and your preferred invoicing name?”\nOn 2026-11-24 (due 2026-12-04), the open item was “We'll issue the PO by Friday Dec 4.”",
       "kind": "internal"
     }
   }

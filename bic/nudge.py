@@ -24,7 +24,8 @@ def quoted_item(thread: Thread, item: Item, limit: int = 72) -> str:
     suffix = "" if excerpt == quote else " …"
     date = thread.messages[item.receipt.message_index].sent_at.date()
     due = f" (due {item.due_date.isoformat()})" if item.due_date else ""
-    return f'On {date.isoformat()}{due}, the open item was “{excerpt}”{suffix}.'
+    end = "" if not suffix and excerpt.rstrip()[-1:] in ".?!" else "."
+    return f'On {date.isoformat()}{due}, the open item was “{excerpt}”{suffix}{end}'
 
 
 def draft_nudge(thread: Thread, decision: Decision, client: LLMClient | None = None) -> dict:

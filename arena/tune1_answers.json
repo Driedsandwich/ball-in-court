@@ -78,7 +78,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Tomas Reinhardt,\n\nOn 2026-11-19 (due 2026-11-20), the open item was “we'll send the contract by Friday.”.\nCould you send the legal update or share when we should expect it?",
+      "text": "Hi Tomas Reinhardt,\n\nOn 2026-11-19 (due 2026-11-20), the open item was “we'll send the contract by Friday.”\nCould you send the legal update or share when we should expect it?",
       "kind": "follow_up"
     }
   },
@@ -138,7 +138,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Lucia Ferreira,\n\nOn 2026-11-18 (due 2026-12-04), the open item was “I'll send the first cut by Dec 4.”.\nCould you share the content or confirm when it will be ready?",
+      "text": "Hi Lucia Ferreira,\n\nOn 2026-11-18 (due 2026-12-04), the open item was “I'll send the first cut by Dec 4.”\nCould you share the content or confirm when it will be ready?",
       "kind": "follow_up"
     }
   },
@@ -198,7 +198,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Jo Whitaker,\n\nOn 2026-11-17 (due 2026-11-24), the open item was “I'll come back with a number by Nov 24.”.\nCould you confirm what you can agree to on that point?",
+      "text": "Hi Jo Whitaker,\n\nOn 2026-11-17 (due 2026-11-24), the open item was “I'll come back with a number by Nov 24.”\nCould you confirm what you can agree to on that point?",
       "kind": "follow_up"
     }
   },
@@ -338,7 +338,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Lena Park,\n\nOn 2026-12-08, the open item was “Can you tell me when the deposit will be paid?”.\nCould you confirm the payment or purchase order status and the next date?",
+      "text": "Hi Lena Park,\n\nOn 2026-12-08, the open item was “Can you tell me when the deposit will be paid?”\nCould you confirm the payment or purchase order status and the next date?",
       "kind": "follow_up"
     }
   },
@@ -492,7 +492,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Sofia Ito,\n\nOn 2026-11-19 (due 2026-11-25), the open item was “We'll send the brief by next Wednesday.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "text": "Hi Sofia Ito,\n\nOn 2026-11-19 (due 2026-11-25), the open item was “We'll send the brief by next Wednesday.”\nCould you share the outstanding brief materials or confirm their delivery date?",
       "kind": "follow_up"
     }
   },
@@ -552,7 +552,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Dario Whitcombe,\n\nOn 2026-11-25 (due 2026-11-30), the open item was “I'll send the tax form on Monday.”.\nCould you share the content or confirm when it will be ready?",
+      "text": "Hi Dario Whitcombe,\n\nOn 2026-11-25 (due 2026-11-30), the open item was “I'll send the tax form on Monday.”\nCould you share the content or confirm when it will be ready?",
       "kind": "follow_up"
     }
   },
@@ -646,7 +646,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-23 (due 2026-11-27), the open item was “We'll send the contract by Friday.”.\nOn 2026-11-24 (due 2026-11-25), the open item was “we'll send our billing details by Wednesday.”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-23 (due 2026-11-27), the open item was “We'll send the contract by Friday.”\nOn 2026-11-24 (due 2026-11-25), the open item was “we'll send our billing details by Wednesday.”",
       "kind": "internal"
     }
   },
@@ -740,7 +740,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Hollis Grant,\n\nOn 2026-11-11, the open item was “Can you share the budget for the Q1 series?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Hollis Grant,\n\nOn 2026-11-11, the open item was “Can you share the budget for the Q1 series?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -910,7 +910,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Beth Calloway,\n\nOn 2026-11-11 (due 2026-12-10), the open item was “We'll release payment by December 10.”.\nCould you confirm the payment or purchase order status and the next date?",
+      "text": "Hi Beth Calloway,\n\nOn 2026-11-11 (due 2026-12-10), the open item was “We'll release payment by December 10.”\nCould you confirm the payment or purchase order status and the next date?",
       "kind": "follow_up"
     }
   },
@@ -970,7 +970,7 @@
     },
     "nudge": {
       "recipient": "creator",
-      "text": "Hi Marlon Pike,\n\nOn 2026-12-09 (due 2026-12-11), the open item was “I'll send both by Friday.”.\nCould you share the content or confirm when it will be ready?",
+      "text": "Hi Marlon Pike,\n\nOn 2026-12-09 (due 2026-12-11), the open item was “I'll send both by Friday.”\nCould you share the content or confirm when it will be ready?",
       "kind": "follow_up"
     }
   },
@@ -1106,7 +1106,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Colm Daly,\n\nOn 2026-12-03 (due 2026-12-07), the open item was “We'll return the redlines early next week.”.\nCould you send the legal update or share when we should expect it?",
+      "text": "Hi Colm Daly,\n\nOn 2026-12-03 (due 2026-12-07), the open item was “We'll return the redlines early next week.”\nCould you send the legal update or share when we should expect it?",
       "kind": "follow_up"
     }
   },
@@ -1223,7 +1223,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-20 (due 2026-11-27), the open item was “I'll talk with Anika and send our counter on paid usage by Nov 27.”.\nOn 2026-12-02 (due 2026-12-04), the open item was “we'll send over an updated fee schedule this week.”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-20 (due 2026-11-27), the open item was “I'll talk with Anika and send our counter on paid usage by Nov 27.”\nOn 2026-12-02 (due 2026-12-04), the open item was “we'll send over an updated fee schedule this week.”",
       "kind": "internal"
     }
   },
@@ -1340,7 +1340,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Marcus Webb,\n\nOn 2026-12-01, the open item was “Can you confirm the go-live date?”.\nCould you reply to that item so we can agree on the next step?",
+      "text": "Hi Marcus Webb,\n\nOn 2026-12-01, the open item was “Can you confirm the go-live date?”\nCould you reply to that item so we can agree on the next step?",
       "kind": "follow_up"
     }
   },
@@ -1423,7 +1423,7 @@
     },
     "nudge": {
       "recipient": "brand",
-      "text": "Hi Ravi Kapoor,\n\nOn 2026-11-12, the open item was “we'll send the key messages and the discount code with it.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "text": "Hi Ravi Kapoor,\n\nOn 2026-11-12, the open item was “we'll send the key messages and the discount code with it.”\nCould you share the outstanding brief materials or confirm their delivery date?",
       "kind": "follow_up"
     }
   },
@@ -1517,7 +1517,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "Please review who should act before contacting either party.\nOn 2026-11-16 (due 2026-11-23), the open item was “I'll send the script outline by Nov 23.”.\nOn 2026-11-17 (due 2026-11-20), the open item was “We'll ship the tea set on Nov 20 so you can film with it.”.",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-16 (due 2026-11-23), the open item was “I'll send the script outline by Nov 23.”\nOn 2026-11-17 (due 2026-11-20), the open item was “We'll ship the tea set on Nov 20 so you can film with it.”",
       "kind": "internal"
     }
   },
@@ -1577,7 +1577,7 @@
     },
     "nudge": {
       "recipient": "manager",
-      "text": "On 2026-12-10 (due 2026-12-14), the open item was “I'll get back to you on the third video after the weekend.”.\nPlease complete the open item or record its next date.",
+      "text": "On 2026-12-10 (due 2026-12-14), the open item was “I'll get back to you on the third video after the weekend.”\nPlease complete the open item or record its next date.",
       "kind": "internal"
     }
   },

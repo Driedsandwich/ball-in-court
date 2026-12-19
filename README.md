@@ -57,7 +57,7 @@ How the sets were used. This is the honest part:
 - **Dev (40).** OpenAI Codex wrote these threads with the code. They are template-like, so the dev numbers are optimistic.
 - **Tune 1 (20).** Claude Sonnet wrote these separately, without seeing the code. We first scored them as a held-out set: 10/20 categories and 15/20 ball holders. We then used their misses to tune the rules.
 - **Tune 2 (20).** A fresh set, scored once after that tuning. It showed the rules had overfit: 9/20 categories. The model's own category was right on 16/20, which led to the model-category step above.
-- **Held-out (20).** A third fresh set, written after the code was frozen and scored once. These are the numbers to trust.
+- **Held-out (20).** A third fresh set, written after the code was frozen and scored once. These are the numbers to trust. After that score we fixed two display bugs (see `DECISIONS.md`), re-scored every set, and no number changed.
 
 The full reports, with a confusion matrix and every miss, are in `arena/eval_report.md`, `arena/tune1_eval_report.md`, `arena/tune2_eval_report.md` and `arena/holdout_eval_report.md`. How each set was labeled is in `data/HOLDOUT*_LABELING.md`.
 
