@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_brand_legal", "confidence": 0.95, "items": [{"kind": "commitment", "message_index": 1, "quote": "I’ll share the revised agreement by Dec 10.", "start": 0, "end": 41, "recipient": "creator", "topic": "legal", "due_date": "2026-12-10"}], "fulfillments": []}}

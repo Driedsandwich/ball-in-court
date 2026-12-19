@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_brand_reply", "confidence": 0.95, "items": [{"kind": "request", "message_index": 0, "quote": "Could you confirm whether you'd like paid whitelisting included?", "start": 105, "end": 166, "recipient": "brand", "topic": "terms"}], "fulfillments": []}}

@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_brand_brief", "confidence": 0.95, "items": [{"kind": "commitment", "message_index": 1, "quote": "I'll send the new brief by Monday.", "start": 0, "end": 34, "recipient": "creator", "topic": "brief", "due_date": "2026-12-07"}], "fulfillments": []}}

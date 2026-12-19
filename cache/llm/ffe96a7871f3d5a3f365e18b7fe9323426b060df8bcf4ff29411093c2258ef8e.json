@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_creator_reply", "confidence": 0.95, "items": [{"kind": "request", "message_index": 1, "quote": "Could you confirm the paid usage for two weeks?", "start": 0, "end": 48, "recipient": "creator", "topic": "terms"}], "fulfillments": []}}

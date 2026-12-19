@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_brand_reply", "confidence": 0.85, "items": [{"kind": "request", "message_index": 2, "quote": "Still blocked. Nobody knows who has final say.", "start": 0, "end": 46, "recipient": "brand", "topic": "reply"}], "fulfillments": [{"message_index": 1, "quote": "Everything is in the shared folder.", "start": 0, "end": 35}]}}

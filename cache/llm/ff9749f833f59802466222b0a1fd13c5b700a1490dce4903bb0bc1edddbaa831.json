@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_creator_reply", "confidence": 0.95, "items": [{"kind": "request", "message_index": 1, "quote": "Please confirm the travel plan by Monday.", "start": 9, "end": 49, "recipient": "creator", "topic": "reply", "due_date": "2026-12-07T23:59:59Z"}], "fulfillments": []}}

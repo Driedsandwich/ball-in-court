@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_brand_reply", "confidence": 0.95, "items": [{"kind": "commitment", "message_index": 1, "quote": "I'll reply with a date by EOD.", "start": 0, "end": 30, "recipient": "creator", "topic": "reply", "due_date": "2026-12-01T23:59:59+00:00"}], "fulfillments": []}}

@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Ball in Court · Deal triage</title>
+<style>
+:root {
+  --outer: #eaf0f7; --surface: #fff; --soft: #f3f6fb; --ink: #15243a; --muted: #465976;
+  --border: #d2dce9; --blue: #184bc5; --blue-soft: #e4edff; --amber: #774200;
+  --amber-soft: #ffedc8; --green: #176047; --green-soft: #dcf5e9; --radius: 14px;
+}
+* { box-sizing: border-box; }
+body { background: var(--outer); color: var(--ink); font: 14px/1.5 system-ui, sans-serif; margin: 0; }
+button, select, textarea { font: inherit; }
+button, select { cursor: pointer; }
+button:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid #3265ee; outline-offset: 2px;
+}
+button:disabled { cursor: default; opacity: .6; }
+.top {
+  min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 12px 24px; background: #142641; color: #fff;
+}
+.wordmark { display: flex; align-items: center; gap: 13px; }
+.logo {
+  width: 38px; height: 38px; display: grid; place-items: center; border-radius: 11px;
+  background: #3769e7; position: relative; overflow: hidden;
+}
+.logo::before, .logo::after { content: ""; position: absolute; border-radius: 50%; }
+.logo::before { width: 17px; height: 17px; border: 2px solid #fff; }
+.logo::after { width: 6px; height: 6px; background: #fff; }
+.branding { font-size: 20px; font-weight: 780; letter-spacing: -.45px; }
+.reference { color: #d0dffb; font-size: 12px; }
+.button {
+  border: 1px solid var(--border); border-radius: 8px; background: white; color: var(--ink);
+  padding: 7px 13px; font-weight: 700; min-height: 36px;
+}
+.button.primary { border-color: var(--blue); background: var(--blue); color: white; }
+.button:hover:not(:disabled), select:hover { box-shadow: inset 0 0 0 1px currentColor; }
+.workspace {
+  display: grid; grid-template-columns: minmax(245px, .83fr) minmax(365px, 1.6fr) minmax(292px, 1fr);
+  gap: 14px; padding: 16px 20px; height: calc(100dvh - 72px); min-height: 490px;
+  max-width: 1700px; margin: auto;
+}
+.panel {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  min-width: 0; min-height: 0; overflow: auto; scrollbar-color: #bac9df transparent;
+  box-shadow: 0 3px 10px #1c335508;
+}
+.panel-header { padding: 16px 17px 13px; border-bottom: 1px solid var(--border); }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 22px; letter-spacing: -.5px; line-height: 1.25; }
+h2 { font-size: 18px; letter-spacing: -.3px; line-height: 1.25; }
+h3 { font-size: 14px; }
+.meta { color: var(--muted); font-size: 12px; }
+.pipeline-title, .between { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pipeline-title { margin-bottom: 12px; }
+select { border: 1px solid var(--border); border-radius: 7px; color: var(--ink); background: #fff; padding: 6px 9px; }
+#deals { display: grid; gap: 6px; padding: 9px; }
+.deal {
+  text-align: left; border: 1px solid transparent; background: var(--soft); color: var(--ink);
+  padding: 10px 10px 9px; border-radius: 9px; width: 100%;
+}
+.deal:hover { border-color: #98b2de; }
+.deal[aria-current="true"] { border-color: #92aced; background: #edf3ff; box-shadow: inset 3px 0 var(--blue); }
+.deal-name { font-size: 13px; display: block; font-weight: 760; }
+.deal-sub { display: block; color: var(--muted); font-size: 11.5px; margin: 2px 0 6px; }
+.tag { font-size: 11px; padding: 2px 6px; border-radius: 5px; font-weight: 760; background: var(--blue-soft); color: #1a45a2; }
+.tag.review { background: var(--amber-soft); color: var(--amber); }
+.tag.close { background: #ffe5e9; color: #842034; }
+.tag.active { background: var(--green-soft); color: var(--green); }
+.legend { display: flex; gap: 5px 13px; flex-wrap: wrap; padding: 11px 17px; border-bottom: 1px solid var(--border); }
+.legend span { font-size: 11px; color: var(--muted); display: inline-flex; align-items: center; gap: 5px; }
+.legend i { height: 9px; width: 9px; border-radius: 2px; }
+.color-open, mark.open { color: var(--amber); background: var(--amber-soft); }
+.color-request, mark.request { color: #173f9a; background: var(--blue-soft); }
+.color-done, mark.done { color: var(--green); background: var(--green-soft); }
+.thread-main { padding: 14px 17px 20px; }
+#timeline { margin-bottom: 17px; border: 1px solid var(--border); border-radius: 9px; background: var(--soft); }
+#timeline summary { font-weight: 750; cursor: pointer; padding: 9px 12px; }
+#timeline ol { margin: 0; padding: 0 12px 10px 28px; }
+#timeline li { padding: 3px 0; }
+#timeline a { color: #1548b7; text-underline-offset: 2px; }
+.message { margin: 0 0 10px; padding: 11px 12px; border: 1px solid var(--border); border-radius: 9px; }
+.message:last-child { margin-bottom: 0; }
+.message:target { outline: 2px solid var(--blue); }
+.message-head { display: flex; gap: 6px 10px; align-items: center; flex-wrap: wrap; margin-bottom: 9px; }
+.role { font-size: 10px; font-weight: 760; text-transform: uppercase; letter-spacing: .07em; color: #364e75; }
+.message time { margin-left: auto; }
+.message-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+mark { border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.right-main { padding: 14px 17px 17px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 8px; background: var(--blue-soft); color: #153d92;
+  border-radius: 8px; padding: 8px 11px; font-weight: 800; margin-bottom: 9px;
+}
+.badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.badge.review { background: var(--amber-soft); color: var(--amber); }
+.reason { color: var(--muted); font-size: 13px; margin-bottom: 13px; }
+.open-item { margin: 9px 0; border-left: 3px solid #b57216; border-radius: 0 7px 7px 0;
+  padding: 8px 10px; background: #fff5df; overflow-wrap: anywhere; }
+.open-item blockquote { padding: 0; margin: 3px 0; }
+.nudge-block { margin-top: 16px; padding-top: 13px; border-top: 1px solid var(--border); }
+textarea {
+  background: #fff; border: 1px solid #9aaccc; border-radius: 8px; color: var(--ink);
+  resize: vertical; padding: 9px; min-height: 110px; width: 100%; margin-top: 7px;
+}
+#nudge { min-height: 150px; }
+.status { color: var(--muted); min-height: 1.5em; margin-top: 5px; }
+.empty { color: var(--muted); padding: 12px; }
+dialog { color: var(--ink); width: min(610px, calc(100vw - 24px)); border: 1px solid var(--border);
+  border-radius: var(--radius); box-shadow: 0 16px 60px #14264140; padding: 20px; }
+dialog::backdrop { background: #14264185; }
+dialog textarea { min-height: 170px; }
+dialog .between { margin-bottom: 7px; }
+.paste-actions { display: flex; gap: 9px; justify-content: flex-end; margin-top: 8px; }
+[hidden] { display: none !important; }
+@media (max-width: 1000px) {
+  .workspace { grid-template-columns: minmax(211px, .8fr) minmax(305px, 1.15fr) minmax(255px, 1fr); padding: 12px; gap: 9px; }
+  .panel-header, .right-main, .thread-main { padding-left: 12px; padding-right: 12px; }
+}
+@media (max-width: 820px) {
+  .workspace { grid-template-columns: minmax(190px, .7fr) minmax(300px, 1.3fr); height: auto; }
+  #pipeline { grid-row: span 2; max-height: 85vh; }
+  #thread-panel { max-height: 72vh; }
+  .top { padding-inline: 12px; }
+}
+@media (max-width: 550px) {
+  .workspace { display: flex; flex-direction: column; }
+  #pipeline { max-height: 260px; }
+  #thread-panel { max-height: 62vh; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wordmark">
+    <div class="logo" aria-hidden="true"></div>
+    <div><div class="branding">Ball in Court</div><div id="reference" class="reference">Deal triage</div></div>
+  </div>
+  <button class="button" type="button" id="paste-button">Paste a thread</button>
+</header>
+<main class="workspace">
+  <aside id="pipeline" class="panel" aria-label="Deal pipeline">
+    <div class="panel-header">
+      <div class="pipeline-title"><h2>Pipeline</h2><div id="deal-count" class="meta" aria-live="polite"></div></div>
+      <select id="filter" aria-label="Filter pipeline">
+        <option value="stalled">Stalled deals</option>
+        <option value="review">Human review</option>
+        <option value="all">All deals</option>
+      </select>
+    </div>
+    <nav id="deals" aria-label="Deals"><p class="empty">Loading deals…</p></nav>
+  </aside>
+  <section id="thread-panel" class="panel" aria-labelledby="thread-title">
+    <div class="panel-header"><h1 id="thread-title">Deal thread</h1><p id="thread-meta" class="meta"></p></div>
+    <div class="legend" aria-label="Receipt highlight colors">
+      <span><i class="color-open"></i>Open commitment</span>
+      <span><i class="color-request"></i>Open request</span>
+      <span><i class="color-done"></i>Fulfilled</span>
+    </div>
+    <div class="thread-main">
+      <details id="timeline" open><summary>Promise ledger</summary><ol id="events"></ol></details>
+      <div id="messages"></div>
+    </div>
+  </section>
+  <aside class="panel" aria-labelledby="court-title">
+    <div class="panel-header"><h2 id="court-title">Next action</h2><p class="meta" id="decision-source"></p></div>
+    <div class="right-main">
+      <div id="ball" class="badge">Ball is with: —</div>
+      <p class="reason" id="reason"></p>
+      <section id="blockers" aria-labelledby="blockers-title" hidden><h3 id="blockers-title">Open items</h3><div id="items"></div></section>
+      <section id="draft" class="nudge-block" hidden>
+        <div class="between"><h3 id="nudge-label">Follow-up draft</h3><button class="button primary" id="copy" type="button">Copy</button></div>
+        <textarea id="nudge" aria-labelledby="nudge-label" spellcheck="true"></textarea>
+        <p class="meta status" id="copy-status" aria-live="polite"></p>
+      </section>
+    </div>
+  </aside>
+</main>
+<dialog id="paste-dialog" aria-labelledby="paste-title">
+  <form id="paste-form">
+    <div class="between"><h2 id="paste-title">Paste a thread</h2><button id="paste-close" type="button" class="button">Close</button></div>
+    <p class="meta" id="paste-format">Paste a thread JSON object or put a role and date above each message. Add a name after a second vertical bar if needed.</p>
+    <textarea id="paste-text" aria-label="Thread to analyze" aria-describedby="paste-format" required
+      placeholder="manager | 2026-12-01&#10;Can you confirm the launch date?&#10;&#10;brand | 2026-12-02&#10;I’ll confirm the launch date by Friday."></textarea>
+    <div class="paste-actions"><button type="submit" class="button primary" id="analyze">Analyze thread</button></div>
+    <p class="meta status" id="paste-status" aria-live="polite"></p>
+  </form>
+</dialog>
+<script>
+"use strict";
+const get = id => document.getElementById(id);
+const labels = {
+  waiting_on_brand_legal: "Brand legal", waiting_on_brand_payment: "Brand payment",
+  waiting_on_brand_brief: "Brand brief", waiting_on_brand_reply: "Brand reply",
+  waiting_on_creator_content: "Creator content", waiting_on_creator_reply: "Creator reply",
+  terms_dispute: "Terms dispute", not_stalled: "Active", walk_away: "Walk away"
+};
+const money = new Intl.NumberFormat("en-US", {style: "currency", currency: "USD", maximumFractionDigits: 0});
+const dates = new Intl.DateTimeFormat("en-US", {month: "short", day: "numeric", timeZone: "UTC"});
+const formatDate = date => dates.format(new Date(date));
+const titleCase = text => text.charAt(0).toUpperCase() + text.slice(1);
+const silent = days => days === 1 ? "1 day silent" : days + " days silent";
+let entries = [], selected = null, pasteEntry = null;
+const drafts = new Map();
+
+function node(tag, className, text) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text !== undefined) element.textContent = text;
+  return element;
+}
+
+function listDeals() {
+  const filter = get("filter").value;
+  const visible = entries.filter(({answer}) => filter === "all" ||
+    (filter === "review" ? answer.should_abstain : answer.category !== "not_stalled" || answer.should_abstain));
+  if (pasteEntry) visible.unshift(pasteEntry);
+  const list = get("deals");
+  list.replaceChildren();
+  get("deal-count").textContent = visible.length + (visible.length === 1 ? " deal" : " deals");
+  for (const entry of visible) {
+    const {thread, answer} = entry;
+    const button = node("button", "deal");
+    button.type = "button";
+    if (selected === entry) button.setAttribute("aria-current", "true");
+    button.append(node("span", "deal-name", entry === pasteEntry ? "Pasted thread" : thread.brand));
+    button.append(node("span", "deal-sub", thread.creator + " · " + money.format(thread.deal_value_usd)));
+    const row = node("span", "between");
+    const tone = answer.should_abstain ? "review" : answer.category === "walk_away" ? "close" : answer.category === "not_stalled" ? "active" : "";
+    row.append(node("span", "tag " + tone, answer.should_abstain ? "Human review" : labels[answer.category]),
+               node("span", "meta", silent(answer.days_silent)));
+    button.append(row);
+    button.addEventListener("click", () => {
+      choose(entry);
+      list.children[visible.indexOf(entry)]?.focus();
+    });
+    list.append(button);
+  }
+  if (!visible.length) list.append(node("p", "empty", "No deals match this filter."));
+  return visible;
+}
+
+function highlight(body, spans) {
+  // The API uses Unicode code points, while JS string indices count UTF-16 units.
+  const chars = Array.from(body);
+  const fragment = document.createDocumentFragment();
+  const boundaries = [...new Set([0, chars.length, ...spans.flatMap(span => [span.start, span.end])])].sort((a, b) => a - b);
+  for (let i = 0; i + 1 < boundaries.length; i++) {
+    const start = boundaries[i], end = boundaries[i + 1];
+    const text = chars.slice(start, end).join("");
+    const active = spans.filter(span => span.start <= start && span.end >= end).sort((a, b) => a.priority - b.priority)[0];
+    if (active) fragment.append(node("mark", active.color, text));
+    else fragment.append(document.createTextNode(text));
+  }
+  return fragment;
+}
+
+function renderThread(thread, answer) {
+  get("thread-title").textContent = selected === pasteEntry ? "Pasted thread" : thread.brand;
+  get("thread-meta").textContent = thread.creator + " · " + thread.messages.length + " messages · " + silent(answer.days_silent);
+  const spans = thread.messages.map(() => []);
+  const events = [];
+  for (const item of answer.ledger) {
+    const r = item.receipt;
+    const color = item.fulfillment ? "done" : item.kind === "request" ? "request" : "open";
+    spans[r.message_index].push({...r, color, priority: 1});
+    events.push({receipt: r, text: titleCase(item.kind) + " · " + item.actor + " → " + item.recipient +
+      (item.due_date ? " · due " + item.due_date : "")});
+    if (item.fulfillment) {
+      const f = item.fulfillment;
+      if (!spans[f.message_index].some(span => span.start === f.start && span.end === f.end && span.priority === 0)) {
+        spans[f.message_index].push({...f, color: "done", priority: 0});
+        events.push({receipt: f, text: "Fulfillment · " + thread.messages[f.message_index].from_role});
+      }
+    }
+  }
+  events.sort((a, b) => a.receipt.message_index - b.receipt.message_index || a.receipt.start - b.receipt.start);
+  get("events").replaceChildren();
+  for (const {receipt, text} of events) {
+    const item = node("li");
+    const link = node("a", "", formatDate(thread.messages[receipt.message_index].sent_at) + " · " + text);
+    link.href = "#message-" + receipt.message_index;
+    link.title = receipt.quote;
+    item.append(link);
+    get("events").append(item);
+  }
+  if (!events.length) get("events").append(node("li", "meta", "No verified ledger items"));
+  const messages = get("messages");
+  messages.replaceChildren();
+  for (const [index, message] of thread.messages.entries()) {
+    const article = node("article", "message");
+    article.id = "message-" + index;
+    const heading = node("div", "message-head");
+    const time = node("time", "meta", formatDate(message.sent_at));
+    time.dateTime = message.sent_at;
+    heading.append(node("strong", "", message.from_name), node("span", "role", message.from_role), time);
+    const body = node("p", "message-body");
+    body.append(highlight(message.body, spans[index]));
+    article.append(heading, body);
+    messages.append(article);
+  }
+  get("thread-panel").scrollTop = 0;
+}
+
+function renderAction(thread, answer) {
+  const badge = get("ball");
+  badge.textContent = "Ball is with: " + (answer.should_abstain ? "Human review" : titleCase(answer.ball_with));
+  badge.classList.toggle("review", answer.should_abstain);
+  get("decision-source").textContent = labels[answer.category] + " · " + ({
+    rules: "Local rules", fixture: "Offline demo cache", cache: "Cached model", live: "Model + rules",
+    "rate-limited": "Local rules after rate limit", "http-error": "Local rules after API error",
+    "invalid-json": "Local rules after invalid model output"
+  }[answer.source] || answer.source);
+  get("reason").textContent = answer.reason;
+  get("blockers").hidden = !answer.open_items.length;
+  const items = get("items");
+  items.replaceChildren();
+  answer.open_items.forEach(item => {
+    const card = node("div", "open-item");
+    const when = thread.messages[item.receipt.message_index].sent_at;
+    card.append(node("strong", "", titleCase(item.kind) + " · " + titleCase(item.owner)),
+                node("blockquote", "", "“" + item.receipt.quote + "”"),
+                node("p", "meta", formatDate(when) + (item.due_date ? " · due " + item.due_date : "")));
+    items.append(card);
+  });
+  get("draft").hidden = answer.nudge.kind === "none";
+  get("nudge-label").textContent = answer.nudge.kind === "internal" ? "Internal note" : "Follow-up draft · " + titleCase(answer.nudge.recipient);
+  get("nudge").value = drafts.get(selected) ?? answer.nudge.text;
+  get("copy-status").textContent = "";
+}
+
+function choose(entry) {
+  selected = entry;
+  renderThread(entry.thread, entry.answer);
+  renderAction(entry.thread, entry.answer);
+  listDeals();
+}
+
+get("filter").addEventListener("change", () => {
+  const visible = listDeals();
+  if (visible.length && !visible.includes(selected)) choose(visible[0]);
+});
+get("nudge").addEventListener("input", event => {
+  if (selected) drafts.set(selected, event.target.value);
+  get("copy-status").textContent = "";
+});
+get("copy").addEventListener("click", async () => {
+  const draft = get("nudge");
+  try {
+    await navigator.clipboard.writeText(draft.value);
+    get("copy-status").textContent = "Copied draft.";
+  } catch {
+    draft.focus();
+    draft.select();
+    get("copy-status").textContent = "Draft selected. Use your copy shortcut.";
+  }
+});
+get("paste-button").addEventListener("click", () => get("paste-dialog").showModal());
+get("paste-close").addEventListener("click", () => get("paste-dialog").close());
+get("paste-form").addEventListener("submit", async event => {
+  event.preventDefault();
+  const status = get("paste-status"), button = get("analyze");
+  status.textContent = "Analyzing…";
+  button.disabled = true;
+  try {
+    const response = await fetch("/api/analyze", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({text: get("paste-text").value})});
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || "Paste analysis failed.");
+    if (pasteEntry) drafts.delete(pasteEntry);
+    pasteEntry = result;
+    choose(result);
+    status.textContent = "";
+    get("paste-dialog").close();
+  } catch (error) {
+    status.textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+});
+
+(async () => {
+  try {
+    const response = await fetch("/api/deals");
+    if (!response.ok) throw new Error("Could not load the pipeline.");
+    const data = await response.json();
+    entries = data.deals;
+    get("reference").textContent = "Reference date · " + data.now.slice(0, 10);
+    const visible = listDeals();
+    if (!selected && visible.length) choose(visible[0]);
+  } catch (error) {
+    get("deals").replaceChildren(node("p", "empty", error.message));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "H001",
+    "category": "waiting_on_brand_legal",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 16,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_legal",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Can you confirm the usage window is 90 days?",
+          "start": 68,
+          "end": 112,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "terms",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 2,
+          "quote": "Yes, 90 days of paid usage.",
+          "start": 0,
+          "end": 27,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "we'll send the contract by Friday.",
+          "start": 59,
+          "end": 93,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-11-20",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "we'll send the contract by Friday.",
+          "start": 59,
+          "end": 93,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-11-20",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 9,
+      "accepted": 9,
+      "repaired": 5,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Tomas Reinhardt,\n\nOn 2026-11-19 (due 2026-11-20), the open item was “we'll send the contract by Friday.”.\nCould you send the legal update or share when we should expect it?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H002",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 8,
+    "reason": "The oldest rule-backed open commitment is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the first cut by Dec 4.",
+          "start": 24,
+          "end": 57,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the first cut by Dec 4.",
+          "start": 24,
+          "end": 57,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 8,
+      "accepted": 8,
+      "repaired": 2,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Lucia Ferreira,\n\nOn 2026-11-18 (due 2026-12-04), the open item was “I'll send the first cut by Dec 4.”.\nCould you share the content or confirm when it will be ready?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H003",
+    "category": "terms_dispute",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 17,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "I'll come back with a number by Nov 24.",
+          "start": 61,
+          "end": 100,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "terms",
+        "due_date": "2026-11-24",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "I'll come back with a number by Nov 24.",
+          "start": 61,
+          "end": 100,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "terms",
+        "due_date": "2026-11-24",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 6,
+      "accepted": 6,
+      "repaired": 3,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Jo Whitaker,\n\nOn 2026-11-17 (due 2026-11-24), the open item was “I'll come back with a number by Nov 24.”.\nCould you confirm what you can agree to on that point?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H004",
+    "category": "waiting_on_brand_payment",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 9,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_payment",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "We'll send the signed contract once our CEO signs.",
+          "start": 28,
+          "end": 78,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "legal",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Attached the signed contract, countersigned by our CEO this morning.",
+          "start": 0,
+          "end": 68,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "I'll send the deposit invoice when the video is live.",
+          "start": 44,
+          "end": 97,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 3,
+          "quote": "Deposit invoice for 50% attached.",
+          "start": 19,
+          "end": 52,
+          "source": "rules"
+        },
+        "owner": "creator",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 5,
+          "quote": "Can you tell me when the deposit will be paid?",
+          "start": 104,
+          "end": 150,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 6,
+          "quote": "I'll raise it with finance today.",
+          "start": 12,
+          "end": 45,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": "2026-12-09",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 5,
+          "quote": "Can you tell me when the deposit will be paid?",
+          "start": 104,
+          "end": 150,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 6,
+          "quote": "I'll raise it with finance today.",
+          "start": 12,
+          "end": 45,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": "2026-12-09",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 13,
+      "accepted": 13,
+      "repaired": 6,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Lena Park,\n\nOn 2026-12-08, the open item was “Can you tell me when the deposit will be paid?”.\nCould you confirm the payment or purchase order status and the next date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H005",
+    "category": "not_stalled",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 0,
+    "reason": "No outstanding action has enough evidence to assign.",
+    "source": "cache",
+    "model_category": "not_stalled",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "we'll send the signed contract on Monday along with the brief.",
+          "start": 9,
+          "end": 71,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "legal",
+        "due_date": "2026-12-14",
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Attached the signed contract and the brief.",
+          "start": 0,
+          "end": 43,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Please send the first draft by Dec 21.",
+          "start": 44,
+          "end": 82,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-12-21",
+        "fulfillment": {
+          "message_index": 3,
+          "quote": "First draft attached.",
+          "start": 0,
+          "end": 21,
+          "source": "rules"
+        },
+        "owner": "creator",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "I'll send the draft early.",
+          "start": 21,
+          "end": 47,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 3,
+          "quote": "First draft attached.",
+          "start": 0,
+          "end": 21,
+          "source": "rules"
+        },
+        "owner": "creator",
+        "status": "fulfilled"
+      }
+    ],
+    "open_items": [],
+    "verification": {
+      "checked": 15,
+      "accepted": 15,
+      "repaired": 6,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "none",
+      "text": "",
+      "kind": "none"
+    }
+  },
+  {
+    "id": "H006",
+    "category": "waiting_on_brand_brief",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 15,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_brief",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll send the brief by next Wednesday.",
+          "start": 12,
+          "end": 51,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "brief",
+        "due_date": "2026-11-25",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll send the brief by next Wednesday.",
+          "start": 12,
+          "end": 51,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "brief",
+        "due_date": "2026-11-25",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 8,
+      "accepted": 8,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Sofia Ito,\n\nOn 2026-11-19 (due 2026-11-25), the open item was “We'll send the brief by next Wednesday.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H007",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 8,
+    "reason": "The model reads this as waiting_on_creator_content (confidence 0.95) and a verified open item backs the creator; rules alone said waiting_on_creator_reply.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the tax form on Monday.",
+          "start": 45,
+          "end": 78,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": "2026-11-30",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the tax form on Monday.",
+          "start": 45,
+          "end": 78,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": "2026-11-30",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 8,
+      "accepted": 8,
+      "repaired": 5,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Dario Whitcombe,\n\nOn 2026-11-25 (due 2026-11-30), the open item was “I'll send the tax form on Monday.”.\nCould you share the content or confirm when it will be ready?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H008",
+    "category": "waiting_on_brand_legal",
+    "ball_with": "brand",
+    "should_abstain": true,
+    "days_silent": 11,
+    "reason": "Two blockers point to different parties (brand and manager).",
+    "source": "cache",
+    "model_category": "waiting_on_brand_legal",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "We'll send the contract by Friday.",
+          "start": 34,
+          "end": 68,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-11-27",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "we'll send our billing details by Wednesday.",
+          "start": 30,
+          "end": 74,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "payment",
+        "due_date": "2026-11-25",
+        "fulfillment": null,
+        "owner": "manager",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "We'll send the contract by Friday.",
+          "start": 34,
+          "end": 68,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-11-27",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "we'll send our billing details by Wednesday.",
+          "start": 30,
+          "end": 74,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "payment",
+        "due_date": "2026-11-25",
+        "fulfillment": null,
+        "owner": "manager",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 5,
+      "accepted": 5,
+      "repaired": 2,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-23 (due 2026-11-27), the open item was “We'll send the contract by Friday.”.\nOn 2026-11-24 (due 2026-11-25), the open item was “we'll send our billing details by Wednesday.”.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "H009",
+    "category": "waiting_on_brand_reply",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 17,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Can you share the budget for the Q1 series?",
+          "start": 32,
+          "end": 75,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We're finalising budgets and will circle back soon.",
+          "start": 0,
+          "end": 51,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Can you share the budget for the Q1 series?",
+          "start": 32,
+          "end": 75,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We're finalising budgets and will circle back soon.",
+          "start": 0,
+          "end": 51,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 6,
+      "accepted": 6,
+      "repaired": 2,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Hollis Grant,\n\nOn 2026-11-11, the open item was “Can you share the budget for the Q1 series?”.\nCould you reply to that item so we can agree on the next step?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H010",
+    "category": "walk_away",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 6,
+    "reason": "The thread contains a deal-ending signal.",
+    "source": "cache",
+    "model_category": "walk_away",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "we will pay $12,000 for one post.",
+          "start": 12,
+          "end": 45,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "First we need you to pay a $400 onboarding fee, fully refundable.",
+          "start": 46,
+          "end": 111,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "We will send a cheque for $12,500 and you return the extra $500 to our shipping coordinator today.",
+          "start": 16,
+          "end": 114,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": "2026-12-11",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [],
+    "verification": {
+      "checked": 6,
+      "accepted": 6,
+      "repaired": 3,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please record the reason this deal is closing and confirm closure in the tracker.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "H011",
+    "category": "waiting_on_brand_payment",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 7,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_payment",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll release payment by December 10.",
+          "start": 25,
+          "end": 62,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": "2026-12-10",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 3,
+          "quote": "Let me check with finance and get back to you.",
+          "start": 0,
+          "end": 46,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll release payment by December 10.",
+          "start": 25,
+          "end": 62,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": "2026-12-10",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 3,
+          "quote": "Let me check with finance and get back to you.",
+          "start": 0,
+          "end": 46,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 9,
+      "accepted": 9,
+      "repaired": 5,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Beth Calloway,\n\nOn 2026-11-11 (due 2026-12-10), the open item was “We'll release payment by December 10.”.\nCould you confirm the payment or purchase order status and the next date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H012",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 4,
+    "reason": "The oldest rule-backed open commitment is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 4,
+          "quote": "I'll send both by Friday.",
+          "start": 18,
+          "end": 43,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": "2026-12-11",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 4,
+          "quote": "I'll send both by Friday.",
+          "start": 18,
+          "end": 43,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": "2026-12-11",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 9,
+      "accepted": 9,
+      "repaired": 4,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Marlon Pike,\n\nOn 2026-12-09 (due 2026-12-11), the open item was “I'll send both by Friday.”.\nCould you share the content or confirm when it will be ready?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H013",
+    "category": "waiting_on_brand_legal",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 15,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_legal",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "please review our draft agreement, attached as brightpine_draft_v1.pdf.",
+          "start": 9,
+          "end": 80,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Two changes: net-30 payment and a 60-day usage cap.",
+          "start": 0,
+          "end": 51,
+          "source": "rules"
+        },
+        "owner": "manager",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Let us know of any changes.",
+          "start": 81,
+          "end": 108,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Two changes: net-30 payment and a 60-day usage cap.",
+          "start": 0,
+          "end": 51,
+          "source": "rules"
+        },
+        "owner": "manager",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Can you confirm both are fine?",
+          "start": 52,
+          "end": 82,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 2,
+          "quote": "Both changes look fine to me.",
+          "start": 0,
+          "end": 29,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "We'll return the redlines early next week.",
+          "start": 261,
+          "end": 303,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "We'll return the redlines early next week.",
+          "start": 261,
+          "end": 303,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 9,
+      "accepted": 8,
+      "repaired": 2,
+      "dropped": [
+        {
+          "source": "llm",
+          "message_index": 2,
+          "quote": "We'll return the redlines early next week.",
+          "reason": "Quote absent from authored text"
+        }
+      ]
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Colm Daly,\n\nOn 2026-12-03 (due 2026-12-07), the open item was “We'll return the redlines early next week.”.\nCould you send the legal update or share when we should expect it?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H014",
+    "category": "terms_dispute",
+    "ball_with": "manager",
+    "should_abstain": true,
+    "days_silent": 16,
+    "reason": "Two blockers point to different parties (brand and manager).",
+    "source": "cache",
+    "model_category": "waiting_on_creator_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Can you confirm Anika accepts that?",
+          "start": 48,
+          "end": 83,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "terms",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Not yet.",
+          "start": 0,
+          "end": 8,
+          "source": "rules"
+        },
+        "owner": "manager",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll talk with Anika and send our counter on paid usage by Nov 27.",
+          "start": 9,
+          "end": 75,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "terms",
+        "due_date": "2026-11-27",
+        "fulfillment": null,
+        "owner": "manager",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "we'll send over an updated fee schedule this week.",
+          "start": 18,
+          "end": 68,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "terms",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll talk with Anika and send our counter on paid usage by Nov 27.",
+          "start": 9,
+          "end": 75,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "terms",
+        "due_date": "2026-11-27",
+        "fulfillment": null,
+        "owner": "manager",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "we'll send over an updated fee schedule this week.",
+          "start": 18,
+          "end": 68,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "terms",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 7,
+      "accepted": 7,
+      "repaired": 3,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-20 (due 2026-11-27), the open item was “I'll talk with Anika and send our counter on paid usage by Nov 27.”.\nOn 2026-12-02 (due 2026-12-04), the open item was “we'll send over an updated fee schedule this week.”.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "H015",
+    "category": "waiting_on_brand_reply",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 10,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Can you do one revision to the intro and resend?",
+          "start": 24,
+          "end": 72,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Revised version attached.",
+          "start": 0,
+          "end": 25,
+          "source": "rules"
+        },
+        "owner": "creator",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Can you confirm the go-live date?",
+          "start": 43,
+          "end": 76,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 3,
+          "quote": "Can you approve the cut or tell me what to change?",
+          "start": 16,
+          "end": 66,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Can you confirm the go-live date?",
+          "start": 43,
+          "end": 76,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 3,
+          "quote": "Can you approve the cut or tell me what to change?",
+          "start": 16,
+          "end": 66,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 11,
+      "accepted": 11,
+      "repaired": 4,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Marcus Webb,\n\nOn 2026-12-01, the open item was “Can you confirm the go-live date?”.\nCould you reply to that item so we can agree on the next step?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H016",
+    "category": "waiting_on_brand_brief",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 14,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_brief",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "We'll ship the sample kit on Monday",
+          "start": 21,
+          "end": 56,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": "2026-11-16",
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "The sample kit shipped today.",
+          "start": 0,
+          "end": 29,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "we'll send the key messages and the discount code with it.",
+          "start": 62,
+          "end": 120,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "brief",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "we'll send the key messages and the discount code with it.",
+          "start": 62,
+          "end": 120,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "brief",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 7,
+      "accepted": 7,
+      "repaired": 2,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Ravi Kapoor,\n\nOn 2026-11-12, the open item was “we'll send the key messages and the discount code with it.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "H017",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": true,
+    "days_silent": 14,
+    "reason": "Two blockers point to different parties (brand and creator).",
+    "source": "rules",
+    "model_category": null,
+    "model_confidence": null,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "I'll send the script outline by Nov 23.",
+          "start": 8,
+          "end": 47,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": "2026-11-23",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll ship the tea set on Nov 20 so you can film with it.",
+          "start": 7,
+          "end": 64,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": "2026-11-20",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "I'll send the script outline by Nov 23.",
+          "start": 8,
+          "end": 47,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "brand",
+        "topic": "content",
+        "due_date": "2026-11-23",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll ship the tea set on Nov 20 so you can film with it.",
+          "start": 7,
+          "end": 64,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": "2026-11-20",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 4,
+      "accepted": 4,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please review who should act before contacting either party.\nOn 2026-11-16 (due 2026-11-23), the open item was “I'll send the script outline by Nov 23.”.\nOn 2026-11-17 (due 2026-11-20), the open item was “We'll ship the tea set on Nov 20 so you can film with it.”.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "H018",
+    "category": "waiting_on_creator_reply",
+    "ball_with": "manager",
+    "should_abstain": false,
+    "days_silent": 8,
+    "reason": "The oldest rule-backed open commitment is assigned to the manager.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 3,
+          "quote": "I'll get back to you on the third video after the weekend.",
+          "start": 21,
+          "end": 79,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-12-14",
+        "fulfillment": null,
+        "owner": "manager",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 3,
+          "quote": "I'll get back to you on the third video after the weekend.",
+          "start": 21,
+          "end": 79,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-12-14",
+        "fulfillment": null,
+        "owner": "manager",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 4,
+      "accepted": 4,
+      "repaired": 3,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "On 2026-12-10 (due 2026-12-14), the open item was “I'll get back to you on the third video after the weekend.”.\nPlease complete the open item or record its next date.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "H019",
+    "category": "not_stalled",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 1,
+    "reason": "No outstanding action has enough evidence to assign.",
+    "source": "cache",
+    "model_category": "not_stalled",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "we'll send the contract by Friday.",
+          "start": 11,
+          "end": 45,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-11-06",
+        "fulfillment": {
+          "message_index": 2,
+          "quote": "Attached the contract",
+          "start": 23,
+          "end": 44,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Can you send it this week?",
+          "start": 26,
+          "end": 52,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "legal",
+        "due_date": "2026-11-20",
+        "fulfillment": {
+          "message_index": 2,
+          "quote": "Attached the contract",
+          "start": 23,
+          "end": 44,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "please sign and return.",
+          "start": 46,
+          "end": 69,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": null,
+        "fulfillment": {
+          "message_index": 3,
+          "quote": "Signed and attached.",
+          "start": 0,
+          "end": 20,
+          "source": "rules"
+        },
+        "owner": "manager",
+        "status": "fulfilled"
+      }
+    ],
+    "open_items": [],
+    "verification": {
+      "checked": 13,
+      "accepted": 13,
+      "repaired": 4,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "none",
+      "text": "",
+      "kind": "none"
+    }
+  },
+  {
+    "id": "H020",
+    "category": "walk_away",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 51,
+    "reason": "The thread contains a deal-ending signal.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [],
+    "open_items": [],
+    "verification": {
+      "checked": 4,
+      "accepted": 4,
+      "repaired": 3,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please record the reason this deal is closing and confirm closure in the tracker.",
+      "kind": "internal"
+    }
+  }
+]

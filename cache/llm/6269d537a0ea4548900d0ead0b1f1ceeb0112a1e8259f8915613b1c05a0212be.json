@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "not_stalled", "confidence": 1.0, "items": [{"kind": "commitment", "message_index": 1, "quote": "I'll issue the PO by Monday.", "start": 0, "end": 27, "recipient": "manager", "topic": "payment", "due_date": "2026-11-30"}], "fulfillments": [{"message_index": 2, "quote": "Issued the PO.", "start": 0, "end": 14}]}}

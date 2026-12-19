@@ -1,0 +1,2335 @@
+[
+  {
+    "id": "T001",
+    "category": "waiting_on_brand_legal",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 16,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_legal",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the clean contract by Friday.",
+          "start": 0,
+          "end": 39,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-11-27",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the clean contract by Friday.",
+          "start": 0,
+          "end": 39,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-11-27",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Quavrell Loom 01 Desk,\n\nOn 2026-11-24 (due 2026-11-27), the open item was “I'll send the clean contract by Friday.”.\nCould you send the legal update or share when we should expect it?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T002",
+    "category": "waiting_on_brand_legal",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 6,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_legal",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "We will return the redlines by 2026-12-09.",
+          "start": 0,
+          "end": 42,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-09",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "We will return the redlines by 2026-12-09.",
+          "start": 0,
+          "end": 42,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-09",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Vextumi Workshop 02 Desk,\n\nOn 2026-12-03 (due 2026-12-09), the open item was “We will return the redlines by 2026-12-09.”.\nCould you send the legal update or share when we should expect it?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T003",
+    "category": "waiting_on_brand_legal",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 9,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_legal",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Could you confirm the signature date by next Tuesday?",
+          "start": 0,
+          "end": 53,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "legal",
+        "due_date": "2026-12-08",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Could you confirm the signature date by next Tuesday?",
+          "start": 0,
+          "end": 53,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "legal",
+        "due_date": "2026-12-08",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Ossavik Objects 03 Desk,\n\nOn 2026-11-30 (due 2026-12-08), the open item was “Could you confirm the signature date by next Tuesday?”.\nCould you send the legal update or share when we should expect it?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T004",
+    "category": "waiting_on_brand_legal",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 7,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_legal",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the NDA by tomorrow.",
+          "start": 0,
+          "end": 30,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-01",
+        "fulfillment": {
+          "message_index": 2,
+          "quote": "Attached is the signed NDA.",
+          "start": 0,
+          "end": 27,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 4,
+          "quote": "We will send the final contract by tomorrow.",
+          "start": 0,
+          "end": 44,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-03",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 4,
+          "quote": "We will send the final contract by tomorrow.",
+          "start": 0,
+          "end": 44,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-03",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 7,
+      "accepted": 7,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Plenver Studio 04 Desk,\n\nOn 2026-12-02 (due 2026-12-03), the open item was “We will send the final contract by tomorrow.”.\nCould you send the legal update or share when we should expect it?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T005",
+    "category": "waiting_on_brand_legal",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 4,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_legal",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I’ll share the revised agreement by Dec 10.",
+          "start": 0,
+          "end": 43,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-10",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I’ll share the revised agreement by Dec 10.",
+          "start": 0,
+          "end": 43,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "legal",
+        "due_date": "2026-12-10",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Nimbrell Foundry 05 Desk,\n\nOn 2026-12-04 (due 2026-12-10), the open item was “I’ll share the revised agreement by Dec 10.”.\nCould you send the legal update or share when we should expect it?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T006",
+    "category": "waiting_on_brand_payment",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 17,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_payment",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll issue the PO by Friday.",
+          "start": 0,
+          "end": 29,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "payment",
+        "due_date": "2026-11-20",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll issue the PO by Friday.",
+          "start": 0,
+          "end": 29,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "payment",
+        "due_date": "2026-11-20",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Drivoxel Supply 06 Desk,\n\nOn 2026-11-20 (due 2026-11-20), the open item was “We'll issue the PO by Friday.”.\nCould you confirm the payment or purchase order status and the next date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T007",
+    "category": "waiting_on_brand_payment",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 6,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_payment",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Can you confirm the deposit by 2026-12-05?",
+          "start": 25,
+          "end": 67,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "payment",
+        "due_date": "2026-12-05",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Can you confirm the deposit by 2026-12-05?",
+          "start": 25,
+          "end": 67,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "payment",
+        "due_date": "2026-12-05",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Kelvumi Goods 07 Desk,\n\nOn 2026-12-01 (due 2026-12-05), the open item was “Can you confirm the deposit by 2026-12-05?”.\nCould you confirm the payment or purchase order status and the next date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T008",
+    "category": "waiting_on_brand_payment",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 4,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_payment",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 0,
+          "quote": "We will send the brief by tomorrow.",
+          "start": 0,
+          "end": 35,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "brief",
+        "due_date": "2026-12-02",
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Here is the brief.",
+          "start": 0,
+          "end": 18,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 3,
+          "quote": "I’ll wire the payment by tomorrow.",
+          "start": 0,
+          "end": 34,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "payment",
+        "due_date": "2026-12-08",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 3,
+          "quote": "I’ll wire the payment by tomorrow.",
+          "start": 0,
+          "end": 34,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "payment",
+        "due_date": "2026-12-08",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 6,
+      "accepted": 6,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Auvren Works 08 Desk,\n\nOn 2026-12-07 (due 2026-12-08), the open item was “I’ll wire the payment by tomorrow.”.\nCould you confirm the payment or purchase order status and the next date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T009",
+    "category": "waiting_on_brand_payment",
+    "ball_with": "brand",
+    "should_abstain": true,
+    "days_silent": 10,
+    "reason": "Two blockers point to different parties (brand and creator).",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We will process the payment by Dec 7.",
+          "start": 0,
+          "end": 37,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "payment",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "I'll upload the first cut by Friday.",
+          "start": 0,
+          "end": 36,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "content",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We will process the payment by Dec 7.",
+          "start": 0,
+          "end": 37,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "payment",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "I'll upload the first cut by Friday.",
+          "start": 0,
+          "end": 36,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "content",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 4,
+      "accepted": 4,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please review who should act before contacting either party.\nOn 2026-12-02 (due 2026-12-07), the open item was “We will process the payment by Dec 7.”.\nOn 2026-12-03 (due 2026-12-04), the open item was “I'll upload the first cut by Friday.”.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "T010",
+    "category": "waiting_on_brand_payment",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 7,
+    "reason": "A verified quote supports the model's open commitment for the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_payment",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Finance is aiming to settle the invoice before the holiday.",
+          "start": 0,
+          "end": 59,
+          "source": "llm"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Finance is aiming to settle the invoice before the holiday.",
+          "start": 0,
+          "end": 59,
+          "source": "llm"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "payment",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 5,
+      "accepted": 5,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Luthivan Press 10 Desk,\n\nOn 2026-12-01, the open item was “Finance is aiming to settle the invoice before the holiday.”.\nCould you confirm the payment or purchase order status and the next date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T011",
+    "category": "waiting_on_brand_brief",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 10,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_brief",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Could you share the brief and talking points by Thursday?",
+          "start": 0,
+          "end": 57,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "brief",
+        "due_date": "2026-11-26",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Could you share the brief and talking points by Thursday?",
+          "start": 0,
+          "end": 57,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "brief",
+        "due_date": "2026-11-26",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Quavrell Loom 11 Desk,\n\nOn 2026-11-26 (due 2026-11-26), the open item was “Could you share the brief and talking points by Thursday?”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T012",
+    "category": "waiting_on_brand_brief",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 8,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_brief",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the new brief by Monday.",
+          "start": 0,
+          "end": 34,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "brief",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll send the new brief by Monday.",
+          "start": 0,
+          "end": 34,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "brief",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Vextumi Workshop 12 Desk,\n\nOn 2026-12-05 (due 2026-12-07), the open item was “I'll send the new brief by Monday.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T013",
+    "category": "waiting_on_brand_brief",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 9,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_brief",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "We'll share the shot list in 2 days.",
+          "start": 0,
+          "end": 36,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "brief",
+        "due_date": "2026-12-03",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "We'll share the shot list in 2 days.",
+          "start": 0,
+          "end": 36,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "brief",
+        "due_date": "2026-12-03",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 5,
+      "accepted": 5,
+      "repaired": 2,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Ossavik Objects 13 Desk,\n\nOn 2026-12-01 (due 2026-12-03), the open item was “We'll share the shot list in 2 days.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T014",
+    "category": "waiting_on_brand_brief",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 6,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Please send the approved talking points by today.",
+          "start": 0,
+          "end": 49,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "brief",
+        "due_date": "2026-12-08",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Please send the approved talking points by today.",
+          "start": 0,
+          "end": 49,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "brief",
+        "due_date": "2026-12-08",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 5,
+      "accepted": 4,
+      "repaired": 1,
+      "dropped": [
+        {
+          "source": "llm",
+          "message_index": 1,
+          "quote": "Here are the talking points.",
+          "reason": "Quote absent from authored text"
+        }
+      ]
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Plenver Studio 14 Desk,\n\nOn 2026-12-08 (due 2026-12-08), the open item was “Please send the approved talking points by today.”.\nCould you share the outstanding brief materials or confirm their delivery date?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T015",
+    "category": "waiting_on_brand_reply",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 13,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Can you confirm the launch window by Tuesday?",
+          "start": 0,
+          "end": 45,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": "2026-11-24",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Can you confirm the launch window by Tuesday?",
+          "start": 0,
+          "end": 45,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": "2026-11-24",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 4,
+      "accepted": 4,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Nimbrell Foundry 15 Desk,\n\nOn 2026-11-20 (due 2026-11-24), the open item was “Can you confirm the launch window by Tuesday?”.\nCould you reply to that item so we can agree on the next step?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T016",
+    "category": "waiting_on_brand_reply",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 15,
+    "reason": "The oldest rule-backed open commitment is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll reply with a date by EOD.",
+          "start": 0,
+          "end": 30,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "reply",
+        "due_date": "2026-12-01",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll reply with a date by EOD.",
+          "start": 0,
+          "end": 30,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "reply",
+        "due_date": "2026-12-01",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Drivoxel Supply 16 Desk,\n\nOn 2026-12-01 (due 2026-12-01), the open item was “I'll reply with a date by EOD.”.\nCould you reply to that item so we can agree on the next step?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T017",
+    "category": "waiting_on_brand_reply",
+    "ball_with": "brand",
+    "should_abstain": true,
+    "days_silent": 6,
+    "reason": "Two blockers point to different parties (brand and creator).",
+    "source": "cache",
+    "model_category": "waiting_on_creator_reply",
+    "model_confidence": 0.9,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Could you confirm the launch slot?",
+          "start": 0,
+          "end": 34,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Can you confirm your own availability by Friday?",
+          "start": 0,
+          "end": 48,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Could you confirm the launch slot?",
+          "start": 0,
+          "end": 34,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Can you confirm your own availability by Friday?",
+          "start": 0,
+          "end": 48,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 5,
+      "accepted": 5,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please review who should act before contacting either party.\nOn 2026-12-02, the open item was “Could you confirm the launch slot?”.\nOn 2026-12-04 (due 2026-12-04), the open item was “Can you confirm your own availability by Friday?”.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "T018",
+    "category": "waiting_on_brand_reply",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 7,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Please reply with a go or hold by Wednesday.",
+          "start": 0,
+          "end": 44,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": "2026-12-02",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Please reply with a go or hold by Wednesday.",
+          "start": 0,
+          "end": 44,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": "2026-12-02",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 2,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Auvren Works 18 Desk,\n\nOn 2026-12-02 (due 2026-12-02), the open item was “Please reply with a go or hold by Wednesday.”.\nCould you reply to that item so we can agree on the next step?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T019",
+    "category": "waiting_on_brand_reply",
+    "ball_with": "none",
+    "should_abstain": true,
+    "days_silent": 8,
+    "reason": "The thread signals a blocker without a verified action to assign.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.85,
+    "ledger": [],
+    "open_items": [],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please review who should act before contacting either party.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "T020",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 6,
+    "reason": "The oldest rule-backed open commitment is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll deliver the first cut by Friday.",
+          "start": 0,
+          "end": 37,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "content",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll deliver the first cut by Friday.",
+          "start": 0,
+          "end": 37,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "content",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Tervuni 20,\n\nOn 2026-12-02 (due 2026-12-04), the open item was “I'll deliver the first cut by Friday.”.\nCould you share the content or confirm when it will be ready?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T021",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 9,
+    "reason": "The oldest rule-backed open request is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Please send the draft by Friday.",
+          "start": 0,
+          "end": 32,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-11-27",
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Attached is the draft.",
+          "start": 0,
+          "end": 22,
+          "source": "rules"
+        },
+        "owner": "creator",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 3,
+          "quote": "Could you send the captions by next Monday?",
+          "start": 0,
+          "end": 43,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 3,
+          "quote": "Could you send the captions by next Monday?",
+          "start": 0,
+          "end": 43,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 7,
+      "accepted": 7,
+      "repaired": 2,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Mivoxen 21,\n\nOn 2026-11-30 (due 2026-12-07), the open item was “Could you send the captions by next Monday?”.\nCould you share the content or confirm when it will be ready?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T022",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 8,
+    "reason": "The oldest rule-backed open commitment is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I’ll upload the edited video in 3 days.",
+          "start": 0,
+          "end": 39,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "content",
+        "due_date": "2026-12-05",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I’ll upload the edited video in 3 days.",
+          "start": 0,
+          "end": 39,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "content",
+        "due_date": "2026-12-05",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Quorali 22,\n\nOn 2026-12-02 (due 2026-12-05), the open item was “I’ll upload the edited video in 3 days.”.\nCould you share the content or confirm when it will be ready?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T023",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 4,
+    "reason": "The oldest rule-backed open request is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 2,
+          "quote": "I'll send the rough cut by tomorrow.",
+          "start": 0,
+          "end": 36,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "content",
+        "due_date": "2026-12-05",
+        "fulfillment": {
+          "message_index": 3,
+          "quote": "Here is the rough cut.",
+          "start": 0,
+          "end": 22,
+          "source": "rules"
+        },
+        "owner": "creator",
+        "status": "fulfilled"
+      },
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 6,
+          "quote": "Will you upload the revisions by Dec 12?",
+          "start": 0,
+          "end": 40,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-12-12",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 6,
+          "quote": "Will you upload the revisions by Dec 12?",
+          "start": 0,
+          "end": 40,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-12-12",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 6,
+      "accepted": 6,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Relluva 23,\n\nOn 2026-12-08 (due 2026-12-12), the open item was “Will you upload the revisions by Dec 12?”.\nCould you share the content or confirm when it will be ready?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T024",
+    "category": "waiting_on_creator_content",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 14,
+    "reason": "The oldest rule-backed open request is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_content",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Any update on the storyboard preview?",
+          "start": 0,
+          "end": 37,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Any update on the storyboard preview?",
+          "start": 0,
+          "end": 37,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Sivendo 24,\n\nOn 2026-11-27, the open item was “Any update on the storyboard preview?”.\nCould you share the content or confirm when it will be ready?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T025",
+    "category": "waiting_on_creator_reply",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 15,
+    "reason": "The oldest rule-backed open request is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Can you confirm whether Thursday works?",
+          "start": 0,
+          "end": 39,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Can you confirm whether Thursday works?",
+          "start": 0,
+          "end": 39,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 4,
+      "accepted": 4,
+      "repaired": 3,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Vellique 25,\n\nOn 2026-11-24, the open item was “Can you confirm whether Thursday works?”.\nCould you confirm your decision so we can move this forward?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T026",
+    "category": "waiting_on_creator_reply",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 8,
+    "reason": "The oldest rule-backed open commitment is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll reply with my choice by Friday.",
+          "start": 0,
+          "end": 36,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "reply",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll reply with my choice by Friday.",
+          "start": 0,
+          "end": 36,
+          "source": "rules"
+        },
+        "actor": "creator",
+        "recipient": "manager",
+        "topic": "reply",
+        "due_date": "2026-12-04",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Praxumo 26,\n\nOn 2026-12-02 (due 2026-12-04), the open item was “I'll reply with my choice by Friday.”.\nCould you confirm your decision so we can move this forward?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T027",
+    "category": "waiting_on_creator_reply",
+    "ball_with": "manager",
+    "should_abstain": false,
+    "days_silent": 7,
+    "reason": "The oldest rule-backed open commitment is assigned to the manager.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.9,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll check the creator's availability by tomorrow.",
+          "start": 0,
+          "end": 50,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": "2026-12-05",
+        "fulfillment": null,
+        "owner": "manager",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll check the creator's availability by tomorrow.",
+          "start": 0,
+          "end": 50,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "reply",
+        "due_date": "2026-12-05",
+        "fulfillment": null,
+        "owner": "manager",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 2,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "On 2026-12-04 (due 2026-12-05), the open item was “I'll check the creator's availability by tomorrow.”.\nPlease complete the open item or record its next date.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "T028",
+    "category": "waiting_on_creator_reply",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 8,
+    "reason": "The oldest rule-backed open request is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Creator: Please confirm the travel plan by Monday.",
+          "start": 0,
+          "end": 50,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Creator: Please confirm the travel plan by Monday.",
+          "start": 0,
+          "end": 50,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": "2026-12-07",
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Tervuni 28,\n\nOn 2026-12-01 (due 2026-12-07), the open item was “Creator: Please confirm the travel plan by Monday.”.\nCould you confirm your decision so we can move this forward?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T029",
+    "category": "terms_dispute",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 13,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Could you confirm a 30-day usage window?",
+          "start": 0,
+          "end": 40,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "terms",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Could you confirm a 30-day usage window?",
+          "start": 0,
+          "end": 40,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "terms",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 6,
+      "accepted": 6,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Rovelloq Lab 29 Desk,\n\nOn 2026-12-03, the open item was “Could you confirm a 30-day usage window?”.\nCould you confirm what you can agree to on that point?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T030",
+    "category": "terms_dispute",
+    "ball_with": "brand",
+    "should_abstain": false,
+    "days_silent": 21,
+    "reason": "The oldest rule-backed open request is assigned to the brand.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Can you confirm the revised fee by Friday?",
+          "start": 0,
+          "end": 42,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "terms",
+        "due_date": "2026-11-27",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 2,
+          "quote": "Can you confirm the revised fee by Friday?",
+          "start": 0,
+          "end": 42,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "terms",
+        "due_date": "2026-11-27",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "brand",
+      "text": "Hi Luthivan Press 30 Desk,\n\nOn 2026-11-24 (due 2026-11-27), the open item was “Can you confirm the revised fee by Friday?”.\nCould you confirm what you can agree to on that point?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T031",
+    "category": "terms_dispute",
+    "ball_with": "none",
+    "should_abstain": true,
+    "days_silent": 11,
+    "reason": "The thread signals a blocker without a verified action to assign.",
+    "source": "cache",
+    "model_category": "terms_dispute",
+    "model_confidence": 1.0,
+    "ledger": [],
+    "open_items": [],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please review who should act before contacting either party.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "T032",
+    "category": "terms_dispute",
+    "ball_with": "creator",
+    "should_abstain": false,
+    "days_silent": 8,
+    "reason": "The oldest rule-backed open request is assigned to the creator.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_reply",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Could you confirm the paid usage for two weeks?",
+          "start": 0,
+          "end": 47,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "terms",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Could you confirm the paid usage for two weeks?",
+          "start": 0,
+          "end": 47,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "terms",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "creator",
+      "text": "Hi Sivendo 32,\n\nOn 2026-12-05, the open item was “Could you confirm the paid usage for two weeks?”.\nCould you confirm what you can agree to on that point?",
+      "kind": "follow_up"
+    }
+  },
+  {
+    "id": "T033",
+    "category": "not_stalled",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 14,
+    "reason": "No outstanding action has enough evidence to assign.",
+    "source": "cache",
+    "model_category": "not_stalled",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 1,
+          "quote": "Please send the draft by Friday.",
+          "start": 0,
+          "end": 32,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "creator",
+        "topic": "content",
+        "due_date": "2026-12-04",
+        "fulfillment": {
+          "message_index": 2,
+          "quote": "Here is the draft.",
+          "start": 0,
+          "end": 18,
+          "source": "rules"
+        },
+        "owner": "creator",
+        "status": "fulfilled"
+      }
+    ],
+    "open_items": [],
+    "verification": {
+      "checked": 8,
+      "accepted": 8,
+      "repaired": 3,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "none",
+      "text": "",
+      "kind": "none"
+    }
+  },
+  {
+    "id": "T034",
+    "category": "not_stalled",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 0,
+    "reason": "Activity is recent and no extracted deadline has passed.",
+    "source": "cache",
+    "model_category": "waiting_on_brand_brief",
+    "model_confidence": 0.95,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll share the brief by next Monday.",
+          "start": 0,
+          "end": 37,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "brief",
+        "due_date": "2026-12-21",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "open_items": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "We'll share the brief by next Monday.",
+          "start": 0,
+          "end": 37,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "brief",
+        "due_date": "2026-12-21",
+        "fulfillment": null,
+        "owner": "brand",
+        "status": "open"
+      }
+    ],
+    "verification": {
+      "checked": 2,
+      "accepted": 2,
+      "repaired": 0,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "none",
+      "text": "",
+      "kind": "none"
+    }
+  },
+  {
+    "id": "T035",
+    "category": "not_stalled",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 14,
+    "reason": "No outstanding action has enough evidence to assign.",
+    "source": "cache",
+    "model_category": "not_stalled",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "commitment",
+        "receipt": {
+          "message_index": 1,
+          "quote": "I'll issue the PO by Monday.",
+          "start": 0,
+          "end": 28,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "manager",
+        "topic": "payment",
+        "due_date": "2026-11-30",
+        "fulfillment": {
+          "message_index": 2,
+          "quote": "Issued the PO.",
+          "start": 0,
+          "end": 14,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      }
+    ],
+    "open_items": [],
+    "verification": {
+      "checked": 4,
+      "accepted": 4,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "none",
+      "text": "",
+      "kind": "none"
+    }
+  },
+  {
+    "id": "T036",
+    "category": "not_stalled",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 12,
+    "reason": "No outstanding action has enough evidence to assign.",
+    "source": "cache",
+    "model_category": "not_stalled",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "Could you send the signed contract by Friday?",
+          "start": 0,
+          "end": 45,
+          "source": "rules"
+        },
+        "actor": "manager",
+        "recipient": "brand",
+        "topic": "legal",
+        "due_date": "2026-12-04",
+        "fulfillment": {
+          "message_index": 1,
+          "quote": "Attached is the signed contract.",
+          "start": 0,
+          "end": 32,
+          "source": "rules"
+        },
+        "owner": "brand",
+        "status": "fulfilled"
+      }
+    ],
+    "open_items": [],
+    "verification": {
+      "checked": 6,
+      "accepted": 6,
+      "repaired": 3,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "none",
+      "text": "",
+      "kind": "none"
+    }
+  },
+  {
+    "id": "T037",
+    "category": "walk_away",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 9,
+    "reason": "The thread contains a deal-ending signal.",
+    "source": "cache",
+    "model_category": "waiting_on_creator_reply",
+    "model_confidence": 0.95,
+    "ledger": [],
+    "open_items": [],
+    "verification": {
+      "checked": 1,
+      "accepted": 1,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please record the reason this deal is closing and confirm closure in the tracker.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "T038",
+    "category": "walk_away",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 26,
+    "reason": "The thread contains a deal-ending signal.",
+    "source": "cache",
+    "model_category": "terms_dispute",
+    "model_confidence": 0.95,
+    "ledger": [],
+    "open_items": [],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please record the reason this deal is closing and confirm closure in the tracker.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "T039",
+    "category": "walk_away",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 17,
+    "reason": "The thread contains a deal-ending signal.",
+    "source": "cache",
+    "model_category": "walk_away",
+    "model_confidence": 1.0,
+    "ledger": [
+      {
+        "kind": "request",
+        "receipt": {
+          "message_index": 0,
+          "quote": "We need you to sign away all rights to the work.",
+          "start": 0,
+          "end": 48,
+          "source": "rules"
+        },
+        "actor": "brand",
+        "recipient": "creator",
+        "topic": "reply",
+        "due_date": null,
+        "fulfillment": null,
+        "owner": "creator",
+        "status": "open"
+      }
+    ],
+    "open_items": [],
+    "verification": {
+      "checked": 4,
+      "accepted": 4,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please record the reason this deal is closing and confirm closure in the tracker.",
+      "kind": "internal"
+    }
+  },
+  {
+    "id": "T040",
+    "category": "walk_away",
+    "ball_with": "none",
+    "should_abstain": false,
+    "days_silent": 7,
+    "reason": "The thread contains a deal-ending signal.",
+    "source": "cache",
+    "model_category": "walk_away",
+    "model_confidence": 0.95,
+    "ledger": [],
+    "open_items": [],
+    "verification": {
+      "checked": 3,
+      "accepted": 3,
+      "repaired": 1,
+      "dropped": []
+    },
+    "nudge": {
+      "recipient": "manager",
+      "text": "Please record the reason this deal is closing and confirm closure in the tracker.",
+      "kind": "internal"
+    }
+  }
+]

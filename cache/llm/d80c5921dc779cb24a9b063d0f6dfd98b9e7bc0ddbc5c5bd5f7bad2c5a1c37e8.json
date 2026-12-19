@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_brand_payment", "confidence": 1.0, "items": [{"kind": "request", "message_index": 1, "quote": "Can you confirm the deposit by 2026-12-05?", "start": 17, "end": 59, "recipient": "brand", "topic": "payment", "due_date": "2026-12-05"}], "fulfillments": []}}

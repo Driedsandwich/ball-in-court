@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_brand_payment", "confidence": 0.95, "items": [{"kind": "commitment", "message_index": 1, "quote": "We'll issue the PO by Friday.", "start": 0, "end": 28, "recipient": "creator", "topic": "payment", "due_date": "2026-11-21"}], "fulfillments": []}}

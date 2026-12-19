@@ -1,0 +1,1 @@
+{"source": "live", "response": {"category": "waiting_on_brand_reply", "confidence": 0.95, "items": [{"kind": "request", "message_index": 1, "quote": "Can you confirm budget and which of the three concepts you want first?", "start": 45, "end": 113, "recipient": "brand", "topic": "terms"}], "fulfillments": []}}
