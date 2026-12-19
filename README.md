@@ -1,6 +1,6 @@
 # Ball in Court
 
-**OVO Hack 48 · Track 3 · Rescue the stalled deal**
+**OVO Hack 48 · Track 3 · Rescue the stalled deal** · [Demo video (2.5 min)](https://youtu.be/wn8RUwtYluc)
 
 Creator–brand deals rarely die in one email. They stall quietly: a contract waits on legal, a draft never arrives, a usage question goes unanswered, a PO was promised "by Friday". Ball in Court reads a stalled thread and tells a talent manager three things, each backed by a quote from the thread:
 
@@ -64,6 +64,10 @@ The full reports, with a confusion matrix and every miss, are in `arena/eval_rep
 ## Model settings
 
 To call the model live, set `BIC_LLM_BASE_URL` (for example `https://generativelanguage.googleapis.com/v1beta/openai`), `BIC_LLM_MODEL`, and `BIC_LLM_KEY_ENV`, the **name** of the environment variable that holds the key. Then omit `--offline`. `BIC_LLM_MIN_INTERVAL` sets the seconds between calls (default 4). After an HTTP 429, the run stops calling the model and uses the rules. In live mode the model provider receives the thread text, so use fictional material for demos.
+
+## Demo video
+
+`video/make_video.py` records the demo by driving the running app with Playwright at 1280×800. It adds a synthesized voice (macOS `say`) and joins the clips with ffmpeg. The scenes and narration are in `video/scenes.json`, and the title and results pages are in `video/slides.html`. Start the app first with `python3 -m bic serve --offline --port 8540 --threads data/holdout3_threads.jsonl`.
 
 ## Tests
 

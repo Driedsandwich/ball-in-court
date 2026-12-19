@@ -1,0 +1,170 @@
+[
+ {
+  "name": "title",
+  "steps": [
+   {
+    "do": "goto",
+    "url": "SLIDES#title",
+    "ms": 400
+   }
+  ],
+  "say": "Ball in Court. Brand deals rarely die in one email. They stall quietly: a contract waits on legal, a draft never arrives, a question goes unanswered. Ball in Court reads the thread and says why it stalled, who holds the ball, and the one message that moves it. Each answer is backed by a quote."
+ },
+ {
+  "name": "pipeline",
+  "steps": [
+   {
+    "do": "goto",
+    "url": "http://127.0.0.1:8540/",
+    "ms": 1500
+   },
+   {
+    "do": "hover",
+    "sel": "#deals",
+    "ms": 900
+   }
+  ],
+  "say": "This is the pipeline. These are twenty held-out threads, written after the code was frozen. Each deal shows its stall reason and how many days it has been silent."
+ },
+ {
+  "name": "legal",
+  "steps": [
+   {
+    "do": "click",
+    "sel": "button.deal:has-text(\"Fernhollow Tea\")",
+    "ms": 1800
+   },
+   {
+    "do": "hover",
+    "sel": "#messages mark",
+    "ms": 1500
+   },
+   {
+    "do": "hover",
+    "sel": "#ball",
+    "ms": 900
+   }
+  ],
+  "say": "Here the brand promised the signed contract by Wednesday. The manager chased on November twenty fifth, and nothing came back. Every promise and request is in the ledger with its exact quote, highlighted in the thread. The ball is with the brand."
+ },
+ {
+  "name": "nudge",
+  "steps": [
+   {
+    "do": "hover",
+    "sel": "#nudge",
+    "ms": 1200
+   },
+   {
+    "do": "click",
+    "sel": "#copy",
+    "ms": 1500
+   }
+  ],
+  "say": "The nudge goes to whoever holds the ball. It names the open item with its quote and date. It is a draft to copy. Nothing is sent automatically."
+ },
+ {
+  "name": "creator",
+  "steps": [
+   {
+    "do": "click",
+    "sel": "button.deal:has-text(\"Marrow & Co Cookware\")",
+    "ms": 2000
+   },
+   {
+    "do": "hover",
+    "sel": "#ball",
+    "ms": 800
+   }
+  ],
+  "say": "The ball is not always with the brand. Here the creator promised reel two and the carousel by Monday, December seventh, and the brand is now waiting. So the nudge goes to the creator."
+ },
+ {
+  "name": "review",
+  "steps": [
+   {
+    "do": "eval",
+    "js": "document.querySelector('#filter').value='review'; document.querySelector('#filter').dispatchEvent(new Event('change',{bubbles:true}))",
+    "ms": 900
+   },
+   {
+    "do": "click",
+    "sel": "button.deal:has-text(\"Hexbloom Games\")",
+    "ms": 2000
+   },
+   {
+    "do": "hover",
+    "sel": "#blockers",
+    "ms": 1200
+   }
+  ],
+  "say": "When two open items point at different sides, it does not guess. The creator owes a storyboard, and the brand owes beta codes. Each is waiting on the other. This thread goes to human review, with both items listed."
+ },
+ {
+  "name": "paste",
+  "steps": [
+   {
+    "do": "click",
+    "sel": "#paste-button",
+    "ms": 700
+   },
+   {
+    "do": "fill",
+    "sel": "#paste-text",
+    "text": "manager | 2026-12-01 | Rae\nHi Talia, can you confirm the usage rights window for the March campaign?\n\nbrand | 2026-12-02 | Talia\nGood question. I'll confirm the usage window with our legal team by Friday.\n\nmanager | 2026-12-09 | Rae\nHi Talia, any news on the usage window?",
+    "ms": 600
+   },
+   {
+    "do": "click",
+    "sel": "#analyze",
+    "ms": 2600
+   }
+  ],
+  "say": "You can paste any thread. Here the brand said it would confirm the usage window by Friday, and then went quiet. The ball is with the brand, and the nudge quotes that promise."
+ },
+ {
+  "name": "diff",
+  "steps": [
+   {
+    "do": "goto",
+    "url": "SLIDES#diff",
+    "ms": 400
+   }
+  ],
+  "say": "So, four parts. A promise ledger. Receipts that must match word for word. The ball goes to the owner of the oldest open item. And when two sides block each other, a human decides."
+ },
+ {
+  "name": "eval",
+  "steps": [
+   {
+    "do": "goto",
+    "url": "SLIDES#eval",
+    "ms": 400
+   }
+  ],
+  "say": "The evaluation is honest. On twenty held-out threads, scored once, the ball holder was right on sixteen, and the stall reason on fifteen. Every proposed quote matched the thread. We also report how we got here. An earlier test set showed our hand rules had overfit, while the model's own reading held up better. So a confident model reading now counts, but only with a verified quote behind it."
+ },
+ {
+  "name": "ai",
+  "steps": [
+   {
+    "do": "goto",
+    "url": "SLIDES#ai",
+    "ms": 400
+   }
+  ],
+  "say": "In the product, Gemini on the free tier reads each thread. Python checks every quote. The answers are cached, so anyone can replay the run with no key. The project was built with AI agents: OpenAI Codex and Claude Code, with Claude Sonnet writing the test sets."
+ },
+ {
+  "name": "next",
+  "steps": [
+   {
+    "do": "goto",
+    "url": "SLIDES#next",
+    "ms": 400
+   }
+  ],
+  "say": "Next: plug it into a real inbox. An MCP server lets other agents ask who holds the ball. The code, the data and every miss are on GitHub. Thanks for watching.",
+  "pad": 1.5
+ }
+]

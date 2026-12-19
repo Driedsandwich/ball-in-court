@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Ball in Court</title>
+<style>
+:root { --ink:#0f1b33; --muted:#4a5672; --accent:#1d4ed8; --navy:#13213f; --line:#d5dcea; --amber:#fde7a8; --blue:#dbe6fb; --green:#d4f1e2; }
+* { box-sizing:border-box; margin:0; }
+body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; background:#ffffff; color:var(--ink); width:1280px; height:800px; overflow:hidden; }
+section { display:none; width:1280px; height:800px; padding:80px 96px; flex-direction:column; justify-content:center; gap:28px; }
+section:target { display:flex; }
+h1 { font-size:68px; letter-spacing:-1.5px; line-height:1.05; }
+h2 { font-size:44px; letter-spacing:-0.8px; }
+p.lead { font-size:28px; color:var(--muted); max-width:1000px; line-height:1.35; }
+.kicker { font-size:18px; font-weight:700; color:var(--accent); text-transform:uppercase; letter-spacing:2px; }
+.grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.card { border:2px solid var(--line); border-radius:14px; padding:24px; }
+.card b { display:block; font-size:25px; margin-bottom:10px; }
+.card span { font-size:20px; color:var(--muted); line-height:1.4; }
+.n { font-size:76px; font-weight:800; color:var(--accent); letter-spacing:-2px; }
+.stats { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.stat { border-left:6px solid var(--accent); padding:6px 0 6px 18px; }
+.stat small { display:block; font-size:19px; color:var(--muted); margin-top:4px; }
+table { border-collapse:collapse; font-size:20px; width:100%; }
+td, th { border-bottom:1px solid var(--line); padding:9px 10px; text-align:left; vertical-align:top; }
+th { color:var(--muted); font-weight:600; }
+ul.big { font-size:26px; line-height:1.6; padding-left:30px; }
+.badge { display:inline-block; background:var(--blue); border-radius:10px; padding:10px 18px; font-size:28px; font-weight:700; }
+.q { background:var(--amber); padding:0 6px; border-radius:4px; }
+</style></head><body>
+
+<section id="title">
+  <div class="kicker">OVO Hack 48 · Track 3 · Rescue the stalled deal</div>
+  <h1>Ball in Court</h1>
+  <p class="lead">Brand deals rarely die in one email. They stall quietly. Ball in Court reads the thread and says why it stalled, who holds the ball, and the one message that moves it, each backed by a quote.</p>
+  <div><span class="badge">Ball is with: Brand</span> &nbsp; <span class="q">“I'll get you the signed-off version by Wednesday.”</span></div>
+</section>
+
+<section id="diff">
+  <div class="kicker">How it decides</div>
+  <div class="grid">
+    <div class="card"><b>1 · Promise ledger</b><span>Every promise and request in the thread, with who owes it, to whom, its due date and the exact quote.</span></div>
+    <div class="card"><b>2 · Receipts</b><span>Every quote must be in the thread word for word, or it is dropped.</span></div>
+    <div class="card"><b>3 · Ball in court</b><span>The owner of the oldest open item holds the ball. A confident model can name a more specific reason, but only with a verified item behind it.</span></div>
+    <div class="card"><b>4 · Abstain</b><span>Two blockers on different sides go to a human, with both items listed. No guessing.</span></div>
+  </div>
+</section>
+
+<section id="eval">
+  <div class="kicker">Honest evaluation · 20 held-out threads, written after the code was frozen, scored once</div>
+  <div class="stats">
+    <div class="stat"><div class="n">16/20</div><small>ball holder correct</small></div>
+    <div class="stat"><div class="n">15/20</div><small>stall reason correct (rules alone: 12/20)</small></div>
+    <div class="stat"><div class="n">133/133</div><small>proposed quotes found word for word</small></div>
+    <div class="stat"><div class="n">2/3</div><small>human-review calls that were right</small></div>
+  </div>
+  <table>
+    <tr><th>Set</th><th>How it was used</th><th>Stall reason</th></tr>
+    <tr><td>Dev, 40 threads</td><td>Written with the code; template-like</td><td>40/40 (optimistic)</td></tr>
+    <tr><td>Tune 1, 20 threads</td><td>First scored as held-out (10/20), then used to tune</td><td>19/20 after tuning</td></tr>
+    <tr><td>Tune 2, 20 threads</td><td>Showed the rules had overfit (9/20); the model alone got 16/20</td><td>14/20 now</td></tr>
+    <tr><td><b>Held-out, 20 threads</b></td><td><b>Fresh, scored once</b></td><td><b>15/20</b></td></tr>
+  </table>
+</section>
+
+<section id="ai">
+  <div class="kicker">How AI is used</div>
+  <ul class="big">
+    <li>In the product, Gemini on the free tier reads each thread and proposes items and a reason. Python checks every quote.</li>
+    <li>Model answers are cached in the repo, so anyone can replay the exact run with no key.</li>
+    <li>Built with AI agents: OpenAI Codex wrote most of the code and the dev set. Claude Code wrote the spec and the evaluation, and merged the changes. Claude Sonnet wrote the three test sets without seeing the code.</li>
+  </ul>
+</section>
+
+<section id="next">
+  <div class="kicker">Next</div>
+  <h2>Plug it into a real inbox, and learn each manager's follow-up style.</h2>
+  <p class="lead">An MCP server lets other AI agents ask who holds the ball. The code, data and every miss are open on GitHub: github.com/Driedsandwich/ball-in-court</p>
+</section>
+</body></html>
