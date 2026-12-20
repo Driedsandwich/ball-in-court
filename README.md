@@ -2,13 +2,13 @@
 
 **OVO Hack 48 · Track 3 · Rescue the stalled deal** · [Demo video (2.5 min)](https://youtu.be/wn8RUwtYluc)
 
-Creator–brand deals rarely die in one email. They stall quietly: a contract waits on legal, a draft never arrives, a usage question goes unanswered, a purchase order was promised "by Friday". Ball in Court reads a stalled thread and tells a talent manager three things, each backed by a quote from the thread:
+Creator–brand deals rarely die in one email. They stall quietly: a contract waits on legal, a draft never arrives, a usage question goes unanswered, a purchase order was promised "by Friday". Ball in Court reads a deal thread and helps a talent manager answer three questions, showing the quotes behind the open items it finds:
 
 1. **Why it stalled.** One of nine categories: waiting on the brand's legal team, payment, brief or reply; waiting on the creator's content or reply; a terms dispute; not stalled (recent activity and no missed deadline); or walk away (a deal-ending signal).
 2. **Who holds the ball.** The brand, the creator, or the manager: whoever owes the earliest promise or request in the thread that is still open. Every open item it finds is listed with who owes it, to whom, its due date and the exact quote.
 3. **The one message that moves it.** A short follow-up to whoever holds the ball. It names the open item with its quote, the date it was written and its due date, if it has one. It is copy-only and never sent automatically.
 
-It does not guess when open items owed by different sides block each other, or when the thread signals a blocker that has no verified item or no clear recipient. Those threads go to human review, with the reason and the open items it found.
+It sends a thread to human review when it detects open items owed by different sides that block each other, or a blocker with no verified item or no clear recipient. The review shows the reason and the open items it found.
 
 Every quote, from the rules or from the model, is a receipt: it must appear in the thread word for word, or it is dropped.
 
@@ -41,7 +41,7 @@ For the 40-thread dev set, run `python3 -m bic arena --offline` and then `python
 
 ## Results
 
-All threads are synthetic. All columns are for the final code with the cached Gemini run. Dev, Tune 1 and Tune 2 were used to make changes, so their numbers are optimistic. The held-out column is the independent estimate. How each set was used is explained below the table. "Expected" means the hand-checked answer for each thread.
+All threads are synthetic. All columns are for the final code with the cached Gemini run. Dev, Tune 1 and Tune 2 were used to make changes, so their numbers are optimistic. The held-out column shows results on synthetic threads that were not used for tuning. How each set was used is explained below the table. "Expected" means the hand-checked answer for each thread.
 
 | | Dev (40) | Tune 1 (20) | Tune 2 (20) | **Held-out (20)** |
 | --- | ---: | ---: | ---: | ---: |
@@ -60,7 +60,7 @@ How the sets were used:
 - **Dev (40, `data/threads.jsonl`).** OpenAI Codex wrote these threads with the code. They are template-like, so the dev numbers are optimistic.
 - **Tune 1 (20, `data/holdout_threads.jsonl`).** Claude Sonnet wrote these separately, without seeing the code. They were first scored as a held-out set: 10/20 categories and 15/20 ball holders. Their misses were then used to tune the rules (now 19/20).
 - **Tune 2 (20, `data/holdout2_threads.jsonl`).** A fresh set, also by Claude Sonnet, first scored after that tuning: 9/20 categories, so the rules had fit the threads they were tuned on. The model's category by itself was right on 16/20, which led to the model-category step above (now 14/20).
-- **Held-out (20, `data/holdout3_threads.jsonl`).** A third fresh set, written by Claude Sonnet after the code was frozen and scored once with that code. After that score, two display bugs were fixed (a weekday followed by a written date, and a doubled period in the follow-up; see `DECISIONS.md`). All four sets were re-scored, and no number changed.
+- **Held-out (20, `data/holdout3_threads.jsonl`).** A third fresh set, written by Claude Sonnet after the code was frozen and scored once with that code. After that score, a date-reading bug (a weekday followed by a written date) and a punctuation bug (a doubled period in the follow-up) were fixed; see `DECISIONS.md`. All four sets were scored again, and no number changed.
 
 The full reports, with a confusion matrix and every miss, are in `arena/eval_report.md`, `arena/tune1_eval_report.md`, `arena/tune2_eval_report.md` and `arena/holdout_eval_report.md`. How each set was labeled is in `data/HOLDOUT*_LABELING.md`.
 
