@@ -25,7 +25,8 @@ THREAD = {
     },
 }
 INPUT = {"type": "object", "required": ["thread"],
-         "properties": {"thread": THREAD, "now": {"type": "string"}}}
+         "properties": {"thread": THREAD, "now": {"type": "string", "description": "ISO 8601 time, e.g. 2026-12-06T09:00:00Z"}},
+         "additionalProperties": False}
 TOOLS = {
     "build_ledger": "Extract verified commitments and requests with exact receipts and fulfillment spans.",
     "who_has_the_ball": "Find the responsible party or return an abstention with open blockers.",
@@ -69,6 +70,9 @@ def handle(request, now, client, polish):
         if not isinstance(name, str) or name not in TOOLS or not isinstance(args, dict):
             return error(-32602, "Unknown tool or invalid arguments")
         try:
+            unknown = sorted(set(args) - set(INPUT["properties"]))
+            if unknown:
+                raise ValueError(f"Unknown argument: {', '.join(unknown)}. {name} accepts: {', '.join(INPUT['properties'])}.")
             thread = Thread.from_dict(args.get("thread"))
             reference = timestamp(args["now"]) if "now" in args else now
             answer = analyze(thread, now=reference, client=client, polish=polish and name == "draft_nudge")
