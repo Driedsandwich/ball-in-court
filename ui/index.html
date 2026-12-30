@@ -201,7 +201,7 @@ const labels = {
 };
 const money = new Intl.NumberFormat("en-US", {style: "currency", currency: "USD", maximumFractionDigits: 0});
 const dates = new Intl.DateTimeFormat("en-US", {month: "short", day: "numeric", timeZone: "UTC"});
-const formatDate = date => dates.format(new Date(date));
+const formatDate = date => dates.format(new Date(date.slice(0, 10)));
 const titleCase = text => text.charAt(0).toUpperCase() + text.slice(1);
 const silent = days => days === 1 ? "1 day silent" : days + " days silent";
 let entries = [], selected = null, pasteEntry = null;

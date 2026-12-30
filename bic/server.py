@@ -11,8 +11,8 @@ from . import analyze
 from .models import Thread, asset_path
 
 MAX_BODY = 250_000
-PASTE_HEADER = re.compile(r"(?im)^(brand|creator|manager)\s*\|\s*([^|\r\n]+?)\s*\|\s*([^|\r\n]+?)[ \t]*$")
-PASTE_SHORT = re.compile(r"(?im)^(brand|creator|manager)\s*\|\s*([^|\r\n]+?)[ \t]*$")
+PASTE_HEADER = re.compile(r"(?im)^(brand|creator|manager)\s*\|\s*([^|\r\n]+?)\s*\|\s*([^|\r\n]+?)[ \t]*\r?$")
+PASTE_SHORT = re.compile(r"(?im)^(brand|creator|manager)\s*\|\s*([^|\r\n]+?)[ \t]*\r?$")
 
 
 def parse_paste(text: str) -> Thread:

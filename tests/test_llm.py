@@ -201,3 +201,25 @@ def test_model_can_anchor_an_explicit_dispute_to_a_verified_terms_request(dev_th
     decision = decide(thread, [model_request], NOW, {"category": "terms_dispute", "confidence": 0.95})
     assert decision.category == "terms_dispute"
     assert decision.ball_with == "brand" and not decision.should_abstain
+
+
+def test_offline_replay_outside_the_checkout(monkeypatch, tmp_path, dev_threads):
+    monkeypatch.chdir(tmp_path)
+    answer = analyze(dev_threads["T010"], client=LLMClient(offline=True))
+    assert answer["source"] == "cache"
+
+
+def test_offline_replay_handles_non_string_model_topic(tmp_path):
+    quote = "We'll reply tomorrow."
+    thread = Thread.from_dict({"messages": [
+        {"from_role": "brand", "sent_at": "2026-12-01", "body": quote},
+    ]})
+    client = LLMClient(offline=True, cache_dir=tmp_path)
+    prompt = analysis_prompt(thread, NOW.isoformat())
+    response = {**RESPONSE, "items": [
+        {"message_index": 0, "quote": quote, "kind": "commitment", "topic": ["reply"]},
+    ]}
+    client.write_cache(tmp_path / f"{client.cache_key(prompt)}.json", response)
+    answer = analyze(thread, client=client)
+    assert answer["source"] == "cache"
+    assert answer["ledger"] == analyze(thread)["ledger"]

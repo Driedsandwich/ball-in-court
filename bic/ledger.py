@@ -206,7 +206,12 @@ def due_date(quote: str, sent_at: datetime, *, event_date: bool = False) -> date
 def clauses(body: str):
     for left, right in authored_spans(body):
         cursor = left
+        # A period in a date such as "by Monday, Dec. 7" stays in the clause.
+        date_breaks = {match.start() + match.group().index(".") + 1
+                       for match in DATE_PATTERN.finditer(body, left, right) if "." in match.group()}
         for boundary in CLAUSE_BREAK.finditer(body, left, right):
+            if boundary.start() in date_breaks:
+                continue
             yield from trimmed_clause(body, cursor, boundary.start())
             cursor = boundary.end()
         yield from trimmed_clause(body, cursor, right)
@@ -442,10 +447,10 @@ def same_obligation(
 def prefer_receipt(item: Item, prior: Item) -> bool:
     if item.receipt.source != prior.receipt.source:
         return item.receipt.source == "rules"
+    if bool(item.due_date) != bool(prior.due_date):
+        return item.due_date is not None
     if item.kind != prior.kind:
         return item.kind == "commitment"
-    if item.due_date and not prior.due_date:
-        return True
     if item.kind == "request":
         return item.due_date == prior.due_date and "?" in item.receipt.quote and "?" not in prior.receipt.quote
     return bool(item.due_date and item.due_date != prior.due_date
@@ -524,8 +529,9 @@ def build_ledger(thread: Thread, model_items: list | None = None,
                 kind == "commitment" and REPORTED_COMMITMENT.match(context)):
             continue
         topic = action_topic(thread, receipt)
-        if topic == "reply" and row.get("topic") in TOPICS:
-            topic = row["topic"]
+        model_topic = row.get("topic")
+        if topic == "reply" and isinstance(model_topic, str) and model_topic in TOPICS:
+            topic = model_topic
         recipient = recipient_for(thread, receipt.message_index, receipt.quote, topic)
         if recipient == "none" and row.get("recipient") in ROLES and row["recipient"] != actor:
             recipient = row["recipient"]

@@ -11,7 +11,7 @@ from .models import Message, Receipt, Thread, Verification
 FORWARD_HEADER = re.compile(
     r"(?im)^\s*(?:[-–_]{2,}\s*(?:forwarded|original) message\b[^\n]*"
     r"|begin forwarded message:\s*$|forwarded message:\s*$"
-    r"|on [^\n]+ wrote:\s*$|--[ \t]*$|_{4,}[ \t]*$)"
+    r"|on [^\n]+ wrote:\s*$|(?:--|_{4,})[ \t]*\r?$)"
 )
 QUOTED_LINE = re.compile(r"(?m)^[ \t]*>[^\n]*(?:\n|$)")
 MAIL_HEADERS = re.compile(r"(?im)^[ \t]*from:[^\n]*\n[ \t]*(?:sent|date|to|subject):[^\n]*")
