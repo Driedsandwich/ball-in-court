@@ -86,3 +86,11 @@ def test_http_routes_and_paste(tmp_path):
     result = json.loads(result)
     assert result["thread"]["messages"][0]["from_name"] == "Tavlen Desk"
     assert result["answer"]["ball_with"] == "brand"
+
+
+def test_paste_crlf_headers_preserve_original_body():
+    body = "📩 ご確認を\r\nPlease send the contract."
+    thread = parse_paste(f"manager | 2026-12-01 | Rae\r\n{body}\r\n\r\nbrand | 2026-12-02\r\nStill in review.")
+    first, second = thread.messages
+    assert first.from_name == "Rae" and first.body == body
+    assert second.body == "Still in review."

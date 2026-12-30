@@ -47,8 +47,10 @@ class LLMClient:
         key_env = os.environ.get("BIC_LLM_KEY_ENV")
         self.key = os.environ.get(key_env) if key_env and not offline else None
         self.cache_dir = cache_dir or (Path.cwd() / "cache" / "llm")
-        self.model = os.environ.get("BIC_LLM_MODEL") or self._recorded_model() or DEMO_MODEL
         self.bundled_dir = asset_path("cache/llm")
+        self.model = (os.environ.get("BIC_LLM_MODEL") or self._recorded_model(self.cache_dir)
+                      or (offline and cache_dir is None and self._recorded_model(self.bundled_dir))
+                      or DEMO_MODEL)
         self.min_interval = float(os.environ.get("BIC_LLM_MIN_INTERVAL", "4"))
         if not math.isfinite(self.min_interval) or self.min_interval < 0:
             raise ValueError("BIC_LLM_MIN_INTERVAL must be a finite nonnegative number")
@@ -56,9 +58,10 @@ class LLMClient:
         self.last_call: float | None = None
         self.last_status = "rules"
 
-    def _recorded_model(self) -> str | None:
+    @staticmethod
+    def _recorded_model(directory: Path) -> str | None:
         """The model that produced the bundled cache, so an offline replay needs no settings."""
-        marker = self.cache_dir / "MODEL"
+        marker = directory / "MODEL"
         try:
             name = marker.read_text(encoding="utf-8").strip()
         except OSError:

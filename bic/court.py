@@ -29,10 +29,12 @@ REFUSAL = re.compile(
     r"\b(?:outside (?:this|our|the) (?:cycle|scope|budget|window)|off the table|isn['’]t a fit|not a fit)\b|"
     r"\bwe(?:['’]re| are) (?:not able|unable) to (?:proceed|move forward)\b", re.I,
 )
+CLOSE_DEAL = re.compile(r"\bclose (?:this (?:deal|out)|the deal)\b", re.I)
+NEGATED_CLOSE = re.compile(r"\b(?:not|never|cannot|\w+n['’]t)\s+(?:yet\s+)?$", re.I)
 WALK = re.compile(
     r"\b(?:gift[- ]card|seed phrase|bank password|pay (?:an|a|the) upfront|"
     r"no payment ever|unpaid forever|sign away all rights|"
-    r"we(?:'re| are) walking away|close this (?:deal|out)|close the deal|"
+    r"we(?:'re| are) walking away|"
     r"we decline (?:the|this) deal|do not proceed with this deal|"
     r"we(?:['’]re| are) declining and will not (?:continue|proceed)|"
     r"(?:return|send|wire) (?:us |back )?(?:the )?(?:extra|excess|difference) \$?\d+|"
@@ -72,7 +74,9 @@ def thread_signals(thread: Thread, now: datetime) -> tuple[bool, bool, bool]:
         if message.from_role == "brand":
             latest_brand = message.sent_at
         for quote, _, _ in clauses(message.body):
-            if WALK.search(quote):
+            close_deal = any(not NEGATED_CLOSE.search(quote, 0, match.start())
+                             for match in CLOSE_DEAL.finditer(quote))
+            if WALK.search(quote) or close_deal:
                 walk = True
             if message.from_role == "brand" and REFUSAL.search(quote):
                 refusal_at = message.sent_at

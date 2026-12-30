@@ -74,7 +74,7 @@ To call the model live, set `BIC_LLM_BASE_URL` (for example `https://generativel
 
 ## Tests
 
-Install pytest first (`python3 -m pip install 'pytest>=7'`). Then `python3 -m pytest` runs 64 tests with no network.
+Install pytest first (`python3 -m pip install 'pytest>=7'`). Then `python3 -m pytest` runs 71 tests with no network.
 
 ## How this was built
 

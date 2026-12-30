@@ -350,3 +350,34 @@ def test_model_receipt_cannot_remove_negation_or_displace_a_rule():
 ])
 def test_due_date(text, expected):
     assert due_date(text, timestamp("2026-12-01T09:00:00Z")) == expected
+
+
+def test_windows_email_signature_does_not_fulfill_a_request():
+    request = ("manager", "Please send the contract.", "brand")
+    signature = ("brand", "Still with legal.\r\n-- \r\nContract attached.", "manager")
+    (waiting,) = analyze(thread_with(request, signature))["open_items"]
+    assert waiting["receipt"]["quote"] == request[1]
+
+
+def test_abbreviated_month_preserves_due_date_and_receipt():
+    quote = "We'll send the contract by Monday, Jan. 15."
+    answer = analyze(thread_with(("brand", quote, "manager")), now="2027-01-01")
+    (item,) = answer["open_items"]
+    assert item["due_date"] == "2027-01-15"
+    assert item["receipt"]["quote"] == quote
+
+
+def test_undated_promise_preserves_the_request_deadline():
+    request = ("manager", "Please send the contract by December 2.", "brand")
+    promise = ("brand", "I'll send the contract.", "manager")
+    answer = analyze(thread_with(request, promise), now="2026-12-03")
+    assert answer["ball_with"] == "brand"
+    assert answer["open_items"][0]["due_date"] == "2026-12-02"
+
+
+def test_negated_closure_keeps_the_follow_up():
+    promise = ("brand", "I'll send the contract.", "manager")
+    reply = ("manager", "Please do not close this out.", "brand")
+    answer = analyze(thread_with(promise, reply))
+    assert answer["ball_with"] == "brand"
+    assert answer["nudge"]["kind"] == "follow_up"
